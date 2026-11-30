@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Sat, Nov 28, 10:15 AM ET",
+    "updated_at": "Mon, Nov 30, 2:25 PM ET",
     "headline": "Your business texting is approved, and your new ads come to you for review on Monday.",
     "body": "Done: the website is live in English and Spanish, the first issue of The Weekly went out Nov 24, your texting registration was approved on Nov 26, and roomvu has turned off its newsletter emails. Next: ads for new clients and agent recruiting come to you for approval by Monday, Nov 30, and the second issue of The Weekly. Still open: the small website changes from Maria's notes, cancelling roomvu before Jan 27, Facebook access from Creative One and the Google Workspace setup.",
-    "needs_you": "Yilian: save the card for Google Workspace in the password vault, send Maria's own photos for the newsletter, and update your website link and logo everywhere. Maria: review the new ads on Monday, register the DBA and book a photo shoot after your trip.",
+    "needs_you": "Maria: answer our Nov 30 email (review call length, Google Workspace, and how your new phone number should answer). Yilian: save the card for Google Workspace in the password vault, send Maria's own photos for the newsletter, and update your website link and logo everywhere. Maria: review the new ads on Monday, register the DBA and book a photo shoot after your trip.",
     "next_call": "Thu, Dec 3, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -245,10 +245,10 @@
       "id": "t27",
       "area": "Booking and follow-up",
       "task": "AI phone assistant and missed-call text back",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Next, now that texting is approved",
-      "note": "Texting was approved on Nov 26, so this can start."
+      "when": "Waiting on Maria's answer",
+      "note": "Texting was approved on Nov 26. Nov 30: your new number, (786) 404-9960, is set up and ready. We asked Maria how calls should be handled: an AI assistant that answers common questions about how Maria works, takes messages and books calls (our recommendation, and it won't discuss anything financial), or forwarding calls to her cell."
     },
     {
       "id": "t28",
@@ -267,6 +267,15 @@
       "owner": "Meghan Donnelly",
       "when": "Not scheduled yet",
       "note": "Agreed on the Nov 5 call as a next priority. We will check with F and G, North American and Nationwide whether they can let us know when a policy is approved, so the portal invite goes out on its own."
+    },
+    {
+      "id": "t56",
+      "area": "Booking and follow-up",
+      "task": "Separate booking for current clients",
+      "status": "In progress",
+      "owner": "Meghan Donnelly",
+      "when": "Waiting on Maria's answer",
+      "note": "Current clients get their own booking form on the new website for annual reviews, life changes and general check-ins, instead of the 15-minute intro call for new people. Nov 30: we asked Maria how long these calls should be."
     },
     {
       "id": "t29",
@@ -492,6 +501,15 @@
       "owner": "Maria",
       "when": "Any time",
       "note": "For your video presenter in the free webinar."
+    },
+    {
+      "id": "t57",
+      "area": "From you",
+      "task": "Answer our Nov 30 email: review call length, Google Workspace, phone setup",
+      "status": "Waiting on you",
+      "owner": "Maria Navas",
+      "when": "Sent Nov 30",
+      "note": "Three quick decisions: how long current-client review calls should be, whether to go ahead with Google Workspace Starter (maria@ and hello@floridaretirementstrategies.com, plus email for your Maria Navas brand on the same account), and whether your new number goes to the AI assistant or forwards to your cell."
     },
     {
       "id": "t56",
