@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Wed, Dec 2, 12:55 PM ET",
-    "headline": "Your business texting is approved, and your new ads come to you for review on Monday.",
-    "body": "Done: the website is live in English and Spanish, the first issue of The Weekly went out Nov 24, your texting registration was approved on Nov 26, and roomvu has turned off its newsletter emails. Next: ads for new clients and agent recruiting come to you for approval by Monday, Nov 30, and the second issue of The Weekly. Still open: the small website changes from Maria's notes, cancelling roomvu before Jan 27, Facebook access from Creative One and the Google Workspace setup.",
-    "needs_you": "Yilian: save the card for Google Workspace in the password vault, send Maria's own photos for the newsletter, and update your website link and logo everywhere. Maria: review the new ads on Monday, register the DBA and book a photo shoot after your trip.",
+    "updated_at": "Wed, Dec 2, 1:10 PM ET",
+    "headline": "Your Google Workspace is set up, and your first ads and the automatic newsletter are ready to review on Thursday's call.",
+    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, your texting is approved and Google Workspace is set up. Next: on the Dec 3 call we go over the first ads and the automatic newsletter, and the Maria Navas website design is coming this week. Still open: the small website changes, cancelling roomvu before Jan 27 and Facebook access from Creative One.",
+    "needs_you": "Maria: think over the agent community idea before Thursday's call, register the DBA and book a photo shoot after your trip. Yilian: accept the Slack invite in your email, remove Summit Life and update Maria's photos, signature and logo everywhere, and send Maria's own photos for the newsletter.",
     "next_call": "Thu, Dec 3, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -130,8 +130,8 @@
       "task": "Newsletter assistant built inside your GHL",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 26",
-      "note": "It finds the news, writes each issue in Maria's voice and saves a draft for approval. About four sections each week, built from your own resource library. Nothing goes to subscribers on its own. Before the next issue we are finding a better way to add pictures to each article. Nov 25: Maria asked to see the second issue. Nov 26: Maria asked for a copy of the Tuesday newsletter."
+      "when": "Dec 2",
+      "note": "It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own. Dec 2: the process is proven after the first issues, and the automatic weekly run is being finished. We show you how it works on the Dec 3 call."
     },
     {
       "id": "t15",
@@ -248,7 +248,7 @@
       "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Waiting on Maria's answer",
-      "note": "Texting was approved on Nov 26. Nov 30: your new number, (786) 404-9960, is set up and ready. We asked Maria how calls should be handled: an AI assistant that answers common questions about how Maria works, takes messages and books calls (our recommendation, and it won't discuss anything financial), or forwarding calls to her cell."
+      "note": "Texting was approved on Nov 26 and your new number, (786) 404-9960, is ready. Maria answered Nov 30: callers can choose the AI assistant or her cell. Dec 2: Maria keeps her own cell number. Calls can be made through the phone app or recorded on her regular phone and saved to the client's notes."
     },
     {
       "id": "t28",
@@ -605,10 +605,10 @@
       "id": "t66",
       "area": "From you",
       "task": "Save a card for Google Workspace in the password vault",
-      "status": "Waiting on you",
+      "status": "Done",
       "owner": "Yilian",
-      "when": "Nov 24",
-      "note": "Maria said yes to Google Workspace on Nov 24. Once Yilian saves the business card in the password vault, Meghan sets it up. Nothing is charged without checking with Maria first. Gives you addresses like maria@ on your new website address."
+      "when": "Dec 2",
+      "note": "Maria shared the card on the Dec 2 call and it is saved in the password vault. It is used only for Google Workspace."
     },
     {
       "id": "t67",
@@ -661,8 +661,8 @@
       "task": "Update your website link and logo everywhere",
       "status": "Waiting on you",
       "owner": "Yilian",
-      "when": "Nov 24",
-      "note": "Yilian said on Nov 24 she will update the logos and email signatures. Also your Google Business Profile and carrier profiles. We update the social accounts once their logins are in the password vault."
+      "when": "Dec 2",
+      "note": "Dec 2: Maria asked Yilian to remove Summit Life from everything and update Maria's photos and signature page everywhere. Also the new website link and logo, your Google Business Profile and carrier profiles. We update the social accounts once their logins are in the password vault."
     },
     {
       "id": "t73",
@@ -731,10 +731,10 @@
       "id": "t80",
       "area": "Booking and follow-up",
       "task": "Add Yilian to Slack as a guest",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "This week",
-      "note": "For quicker messages between calls."
+      "when": "Dec 2",
+      "note": "Invite sent again on Dec 2. Yilian: accept it from your email."
     },
     {
       "id": "t81",
@@ -742,8 +742,8 @@
       "task": "Website updates from your Nov 24 notes",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 24",
-      "note": "Done: the error you found is fixed, the phone number on the form is required and the About page has its own photo. Next: add anyone retiring, other private and public employees and self-employed people to Who we help, and look at adding a reschedule link to the booking thank-you page."
+      "when": "Dec 2",
+      "note": "Done: the error you found is fixed, the phone number on the form is required and the About page has its own photo. Next: Maria asked on Dec 2 to keep Florida educators front and center without turning anyone else away, like firefighters, police officers, and clients' grown children. Also a reschedule link on the booking thank-you page."
     },
     {
       "id": "t82",
@@ -769,22 +769,88 @@
       "task": "Facebook ads for new clients and agent recruiting",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "By Mon, Nov 30",
-      "note": "Maria asked on Nov 25. The ads come to you for review and approval by Monday, Nov 30, with the plan for who sees them and the budget."
+      "when": "Dec 3 call",
+      "note": "Maria asked on Nov 25. Dec 2: the plan is set. Three groups of people: those who don't know you yet see helpful videos and your free retirement guide, people who showed interest but haven't booked get follow-up ads, and anyone who missed or didn't book a call is invited straight to booking. We set the audiences by hand and keep only the ads that work after about a week. Ad examples come to you on the Dec 3 call."
+    },
+    {
+      "id": "t87",
+      "area": "Fix first",
+      "task": "Google Workspace set up",
+      "status": "Done",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 2",
+      "note": "Set up and ready to use, with email on your new website address. We walk you through it on the Dec 3 call. Your files will live in Google Drive and GHL, connected."
+    },
+    {
+      "id": "t88",
+      "area": "Newsletter and content",
+      "task": "Easy way for Maria to send tips and articles to the newsletter",
+      "status": "In progress",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 3 or next week",
+      "note": "From the Dec 2 call: Maria forwards anything she likes to one email address and it goes into the newsletter's source list."
+    },
+    {
+      "id": "t89",
+      "area": "Newsletter and content",
+      "task": "Subject line changes from Maria's emails",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "From the Dec 2 call",
+      "note": "Maria emailed her changes. These get made before the next issue."
+    },
+    {
+      "id": "t90",
+      "area": "Booking and follow-up",
+      "task": "Record the 15-minute intro calls",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "From the Dec 2 call",
+      "note": "Each call outcome is saved to the contact's notes, so follow-up and ads reach the right people. Works from the phone app or Maria's own phone."
+    },
+    {
+      "id": "t91",
+      "area": "Fix first",
+      "task": "Report on the small GHL account charges",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "From the Dec 2 call",
+      "note": "Maria asked about small charges. We send a report and show where to find them in your account settings."
+    },
+    {
+      "id": "t92",
+      "area": "Maria Navas brand",
+      "task": "Maria Navas website design",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "This week",
+      "note": "Promised on the Dec 2 call."
+    },
+    {
+      "id": "t93",
+      "area": "Maria Navas brand",
+      "task": "Idea: a members community for agents",
+      "status": "Waiting on you",
+      "owner": "Maria",
+      "when": "Dec 3 call",
+      "note": "Shared on Dec 2: a members community with daily posts and group training calls, with one-on-one time as an extra. Members would not be able to message or share contacts with each other. Maria is thinking it over for the Dec 3 call."
+    },
+    {
+      "id": "t94",
+      "area": "Fix first",
+      "task": "Training videos and handover for Yilian",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "After the build",
+      "note": "From the Dec 2 call: short videos showing where everything lives and how it works, plus the photo tool so Yilian can make new seasonal photos of Maria. Training calls with Yilian may start after the Dec 3 call."
     }
   ],
   "dates": [
     {
-      "id": "d9",
-      "date": "2026-11-30",
-      "label": "New ads ready for your review",
-      "detail": "Ads for new clients and agent recruiting, with the plan for who sees them"
-    },
-    {
       "id": "d8",
       "date": "2026-12-03",
       "label": "Weekly call",
-      "detail": "10:30 AM ET (9:30 AM CT)"
+      "detail": "10:30 AM ET (9:30 AM CT). First ad examples and the automatic newsletter"
     },
     {
       "id": "d4",
