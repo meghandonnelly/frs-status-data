@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Mon, Nov 30, 2:25 PM ET",
+    "updated_at": "Wed, Dec 2, 12:55 PM ET",
     "headline": "Your business texting is approved, and your new ads come to you for review on Monday.",
     "body": "Done: the website is live in English and Spanish, the first issue of The Weekly went out Nov 24, your texting registration was approved on Nov 26, and roomvu has turned off its newsletter emails. Next: ads for new clients and agent recruiting come to you for approval by Monday, Nov 30, and the second issue of The Weekly. Still open: the small website changes from Maria's notes, cancelling roomvu before Jan 27, Facebook access from Creative One and the Google Workspace setup.",
-    "needs_you": "Maria: answer our Nov 30 email (review call length, Google Workspace, and how your new phone number should answer). Yilian: save the card for Google Workspace in the password vault, send Maria's own photos for the newsletter, and update your website link and logo everywhere. Maria: review the new ads on Monday, register the DBA and book a photo shoot after your trip.",
+    "needs_you": "Yilian: save the card for Google Workspace in the password vault, send Maria's own photos for the newsletter, and update your website link and logo everywhere. Maria: review the new ads on Monday, register the DBA and book a photo shoot after your trip.",
     "next_call": "Thu, Dec 3, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -292,8 +292,8 @@
       "task": "Your own domain and GHL sub-account",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 19",
-      "note": "Nov 19: marianavas.com is taken but unused. We will ask the owner if they will release it. If not, we use mariainavas.com. A DBA for the Maria Navas brand is also likely."
+      "when": "Dec 2",
+      "note": "Dec 2: mariainavas.com is bought. Next: the GHL sub-account for the Maria Navas brand. A DBA for the Maria Navas brand is also likely."
     },
     {
       "id": "t31",
@@ -506,10 +506,10 @@
       "id": "t86",
       "area": "From you",
       "task": "Answer our Nov 30 email: review call length, Google Workspace, phone setup",
-      "status": "Waiting on you",
+      "status": "Done",
       "owner": "Maria Navas",
-      "when": "Sent Nov 30",
-      "note": "Three quick decisions: how long current-client review calls should be, whether to go ahead with Google Workspace Starter (maria@ and hello@floridaretirementstrategies.com, plus email for your Maria Navas brand on the same account), and whether your new number goes to the AI assistant or forwards to your cell."
+      "when": "Nov 30",
+      "note": "Maria answered Nov 30: review calls are 45 minutes, yes to Google Workspace (one user to start), and callers can choose the AI assistant or her cell."
     },
     {
       "id": "t56",
@@ -791,6 +791,206 @@
       "date": "2027-01-27",
       "label": "roomvu renews",
       "detail": "Cancel before this date"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "k22",
+      "date": "2026-12-02",
+      "area": "Maria Navas brand",
+      "decision": "Personal brand website domain is mariainavas.com (bought Dec 2).",
+      "decided_by": "Meghan Donnelly, per Maria on Nov 19",
+      "source": "Nov 19 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/-gQmx9Uk6k3F-NJ4FsyBEf8XpzVTO_X-GDYAddevdUY"
+    },
+    {
+      "id": "k21",
+      "date": "2026-12-02",
+      "area": "Billing",
+      "decision": "The MasterCard is used only for Google Workspace. Monthly invoices stay on Klarna.",
+      "decided_by": "Maria",
+      "source": "Dec 2 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/1ES9n9E3i00Dc3TfiD_kTMpyOtDOUDHg40k1pdeRS1o"
+    },
+    {
+      "id": "k20",
+      "date": "2026-11-30",
+      "area": "Ads",
+      "decision": "Start a new Facebook and Instagram page for Florida Retirement Strategies now and merge the old page later.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"Ad plan for the free guide\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883325968726844412|msg-f:1883338313364512540"
+    },
+    {
+      "id": "k19",
+      "date": "2026-11-30",
+      "area": "Ads",
+      "decision": "Run Spanish ads now, alongside English.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"Ad plan for the free guide\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883325968726844412|msg-f:1883338313364512540"
+    },
+    {
+      "id": "k18",
+      "date": "2026-11-30",
+      "area": "Ads",
+      "decision": "Ads start at $5 a day per ad.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"Ad plan for the free guide\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883325968726844412|msg-f:1883338313364512540"
+    },
+    {
+      "id": "k17",
+      "date": "2026-11-30",
+      "area": "Ads",
+      "decision": "Maria records 5 short phone videos for the ads.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"Ad plan for the free guide\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883325968726844412|msg-f:1883338313364512540"
+    },
+    {
+      "id": "k16",
+      "date": "2026-11-30",
+      "area": "Ads",
+      "decision": "Yilian answers when someone asks to talk to Maria.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"Ad plan for the free guide\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883325968726844412|msg-f:1883338313364512540"
+    },
+    {
+      "id": "k15",
+      "date": "2026-11-30",
+      "area": "Calls and phone",
+      "decision": "Current-client review calls are 45 minutes.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"3 quick decisions\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883311836017562062|msg-f:1883313732341705461"
+    },
+    {
+      "id": "k14",
+      "date": "2026-11-30",
+      "area": "Calls and phone",
+      "decision": "Callers to the new number can choose: the AI assistant or Maria's cell.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"3 quick decisions\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883311836017562062|msg-f:1883313732341705461"
+    },
+    {
+      "id": "k13",
+      "date": "2026-11-30",
+      "area": "Google Workspace",
+      "decision": "Yes to Google Workspace, starting with one user (Maria).",
+      "decided_by": "Maria and Yilian",
+      "source": "Replies to \"3 quick decisions\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1883311836017562062|msg-f:1883316818732772112"
+    },
+    {
+      "id": "k12",
+      "date": "2026-11-19",
+      "area": "Maria Navas brand",
+      "decision": "Personal brand domain: ask the owner of marianavas.com to release it; if not, use mariainavas.com.",
+      "decided_by": "Maria",
+      "source": "Nov 19 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/-gQmx9Uk6k3F-NJ4FsyBEf8XpzVTO_X-GDYAddevdUY"
+    },
+    {
+      "id": "k11",
+      "date": "2026-11-19",
+      "area": "Newsletter",
+      "decision": "The Weekly goes to Maria for approval on Monday and sends Tuesday at 9:00 AM.",
+      "decided_by": "Maria",
+      "source": "Nov 19 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/-gQmx9Uk6k3F-NJ4FsyBEf8XpzVTO_X-GDYAddevdUY"
+    },
+    {
+      "id": "k10",
+      "date": "2026-11-19",
+      "area": "Website",
+      "decision": "No outside legal review. The website launches as is with the current disclaimer.",
+      "decided_by": "Maria",
+      "source": "Nov 19 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/-gQmx9Uk6k3F-NJ4FsyBEf8XpzVTO_X-GDYAddevdUY"
+    },
+    {
+      "id": "k09",
+      "date": "2026-11-19",
+      "area": "Newsletter",
+      "decision": "Holiday greetings and other lifestyle content go out as standalone emails, not in The Weekly.",
+      "decided_by": "Maria and Meghan",
+      "source": "Nov 19 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/-gQmx9Uk6k3F-NJ4FsyBEf8XpzVTO_X-GDYAddevdUY"
+    },
+    {
+      "id": "k08",
+      "date": "2026-11-16",
+      "area": "Maria Navas brand",
+      "decision": "Personal brand palette: Honey and Rose.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to the brand board email",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1881698942683077701|msg-f:1882043478759932286"
+    },
+    {
+      "id": "k07",
+      "date": "2026-11-16",
+      "area": "Florida Retirement Strategies",
+      "decision": "Maria picked her Florida Retirement Strategies logo.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"Pick your logo\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1881699155126197942|msg-f:1882043399422707125"
+    },
+    {
+      "id": "k06",
+      "date": "2026-11-12",
+      "area": "Florida Retirement Strategies",
+      "decision": "New business name and website: Florida Retirement Strategies, floridaretirementstrategies.com.",
+      "decided_by": "Maria",
+      "source": "Maria's reply to \"New domain options\"",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1881672596748357767|msg-f:1881683097135803131"
+    },
+    {
+      "id": "k05",
+      "date": "2026-11-05",
+      "area": "Leads and booking",
+      "decision": "Calls booked through the funnel must be confirmed by the lead before they land on the calendar.",
+      "decided_by": "Maria and Meghan",
+      "source": "Nov 5 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/ZLCgJNtDe7YdV2momtnHHbogmz6kYnp2g2zOWuhMvY4"
+    },
+    {
+      "id": "k04",
+      "date": "2026-11-05",
+      "area": "Content",
+      "decision": "All content and ads are made in English and Spanish.",
+      "decided_by": "Maria",
+      "source": "Nov 5 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/ZLCgJNtDe7YdV2momtnHHbogmz6kYnp2g2zOWuhMvY4"
+    },
+    {
+      "id": "k03",
+      "date": "2026-11-04",
+      "area": "Calls and phone",
+      "decision": "New local number: option 1, (786) 404-9960.",
+      "decided_by": "Yilian",
+      "source": "Yilian's email",
+      "source_url": "https://mail.google.com/mail/?authuser=meghan@meghandonnelly.com#all/thread-f:1880771958310101500|msg-f:1880932346007207538"
+    },
+    {
+      "id": "k02",
+      "date": "2026-10-22",
+      "area": "Plan",
+      "decision": "Two brands: Florida Retirement Solutions (now Strategies) for consumers is priority one; the Maria Navas brand for agents is built alongside it.",
+      "decided_by": "Maria and Yilian",
+      "source": "Oct 22 review call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/O192L9EaPA753Z2iSLYZ0-pWd4tgj7-MJTwzWmQqYBU"
+    },
+    {
+      "id": "k01",
+      "date": "2026-10-22",
+      "area": "Newsletter",
+      "decision": "The newsletter moves from roomvu to GHL. roomvu is not renewed after February.",
+      "decided_by": "Maria and Yilian",
+      "source": "Oct 22 review call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/O192L9EaPA753Z2iSLYZ0-pWd4tgj7-MJTwzWmQqYBU"
     }
   ]
 }
