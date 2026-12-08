@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Tue, Dec 8, 12:30 PM ET",
-    "headline": "Your new email and ads are ready, and the ads come to you for feedback next.",
-    "body": "Done: the website is live in English and Spanish with pages for anyone retiring and for current clients, The Weekly goes out every Tuesday, booking reminders and follow-up are live and your new Google Workspace email is set up. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, and we build the Spanish edition of The Weekly. Still open: a 45-minute review calendar for current clients, new Facebook and Instagram pages, review requests and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: send the English and Spanish voice recordings, pick a holiday calendar for your booking page and let us know about the agent community idea. Yilian: move your industry newsletters to the new business email, accept the Slack invite and remove Summit Life and update Maria's photos everywhere.",
+    "updated_at": "Tue, Dec 8, 12:50 PM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, and the new ads come to you for feedback next.",
+    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, booking reminders and follow-up are live, your new Google Workspace email is set up and mariainavas.com is yours. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, plus new Facebook and Instagram pages and the Maria Navas website design. Still open: a review calendar for current clients, the phone assistant, the Spanish edition of The Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: send the English and Spanish voice recordings and pick a holiday calendar for your booking page. Yilian: move your industry newsletters to the new business email and remove Summit Life and update Maria's photos everywhere. Creative One still needs to give us access to your Facebook page.",
     "next_call": "Thu, Dec 10, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -137,10 +137,10 @@
       "id": "t15",
       "area": "Newsletter and content",
       "task": "Checked FRS tips and the weekly automatic run",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Early Nov",
-      "note": "Each tip is confirmed against official FRS pages before it can be used. Agreed on Nov 19: for the first 30 to 60 days we double check the facts in each issue."
+      "when": "Dec 8",
+      "note": "Being set up now. Each tip is checked against official FRS pages before it can be used, and we double check the facts in each issue."
     },
     {
       "id": "t16",
@@ -184,8 +184,8 @@
       "task": "Export roomvu data and cancel",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 4",
-      "note": "Nov 25: roomvu confirmed your newsletter emails are turned off. Dec 4: Maria forwarded a roomvu notice that it still has 3 social posts scheduled for Dec 7 to 13. Next: turn off roomvu's posts and cancel the account or its renewal before Jan 27."
+      "when": "Dec 8",
+      "note": "Your roomvu data is exported and saved in GHL, and roomvu's newsletter emails are turned off. Not cancelled yet. Next: cancel the account or turn off its renewal before Jan 27."
     },
     {
       "id": "t22",
@@ -254,10 +254,10 @@
       "id": "t28",
       "area": "Booking and follow-up",
       "task": "Lead and client follow-up journeys",
-      "status": "Done",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Dec 2",
-      "note": "Live: the free guide, the booking page and the follow-up after someone books. The ads and the messages that send the guide are on their own task."
+      "note": "Live: the free guide, the booking page and the follow-up after someone books. Next: the messages that send the guide and check in two days later, which go with the new ads."
     },
     {
       "id": "t55",
@@ -281,19 +281,19 @@
       "id": "t29",
       "area": "Maria Navas brand",
       "task": "Brand voice from your interviews and videos",
-      "status": "Done",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Dec 3",
-      "note": "Built from your interviews, videos and our calls. It is used for the website, The Weekly and the ads."
+      "note": "Built from your interviews, videos and our calls. It is already used for the website, The Weekly and the ads."
     },
     {
       "id": "t30",
       "area": "Maria Navas brand",
-      "task": "Your own domain and GHL sub-account",
-      "status": "In progress",
+      "task": "Your own domain: mariainavas.com",
+      "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Dec 2",
-      "note": "Dec 2: mariainavas.com is bought. Next: the GHL sub-account for the Maria Navas brand. A DBA for the Maria Navas brand is also likely."
+      "note": "mariainavas.com is bought and set up with your Google Workspace email."
     },
     {
       "id": "t31",
@@ -479,10 +479,10 @@
       "id": "t52",
       "area": "Fix first",
       "task": "Admin access to your Facebook page and ad account",
-      "status": "Done",
-      "owner": "Meghan Donnelly",
-      "when": "Dec 3",
-      "note": "No longer needed. Decided on Dec 3: we set up new Facebook and Instagram pages for Florida Retirement Strategies instead."
+      "status": "Waiting on you",
+      "owner": "Maria and Yilian",
+      "when": "Waiting on Creative One",
+      "note": "Creative One's team still needs to give us admin access to your Facebook page and ad account. Maria forwarded their last reply on Nov 17. Meanwhile we are setting up new pages for Florida Retirement Strategies."
     },
     {
       "id": "t53",
@@ -551,10 +551,10 @@
       "id": "t60",
       "area": "Fix first",
       "task": "New website address: floridaretirementstrategies.com",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 8",
-      "note": "Your full website is live here since Nov 23. Checked Dec 8: flretirementsolutions.com and www.flretirementsolutions.com both forward here. Next: the short \"fl\" version, flretirementstrategies.com, still does not load and will point here too."
+      "when": "Nov 23",
+      "note": "Your full website has been live here since Nov 23. flretirementsolutions.com and www.flretirementsolutions.com both forward here."
     },
     {
       "id": "t61",
@@ -587,10 +587,10 @@
       "id": "t64",
       "area": "Maria Navas brand",
       "task": "Brand board: colors, fonts and photo style",
-      "status": "Done",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Nov 16",
-      "note": "Maria picked Honey and Rose on Nov 16. It is used on your website, the guide and the ads."
+      "note": "Maria picked Honey and Rose on Nov 16. Social posts and everything else will be built from it."
     },
     {
       "id": "t65",
@@ -722,10 +722,10 @@
       "id": "t80",
       "area": "Booking and follow-up",
       "task": "Add Yilian to Slack as a guest",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 2",
-      "note": "Invite sent again on Dec 2. Yilian: accept it from your email."
+      "when": "Dec 8",
+      "note": "Yilian is in Slack."
     },
     {
       "id": "t81",
@@ -740,10 +740,10 @@
       "id": "t82",
       "area": "From you",
       "task": "Send Maria's own photos for the newsletter",
-      "status": "Waiting on you",
+      "status": "Done",
       "owner": "Yilian",
-      "when": "From the Nov 24 email",
-      "note": "Maria prefers her own photos in The Weekly. Yilian will find them and send them over."
+      "when": "Dec 8",
+      "note": "New photos of Maria are made and ready for The Weekly."
     },
     {
       "id": "t83",
@@ -778,8 +778,8 @@
       "task": "Easy way for Maria to send tips and articles to the newsletter",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 3 or next week",
-      "note": "From the Dec 2 call: Maria forwards anything she likes to one email address and it goes into the newsletter's source list."
+      "when": "Dec 8",
+      "note": "Maria forwards anything she likes to one email address and it goes into the newsletter's source list. We will send a short video showing how to use it."
     },
     {
       "id": "t89",
@@ -803,36 +803,36 @@
       "id": "t91",
       "area": "Fix first",
       "task": "Report on the small GHL account charges",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "From the Dec 2 call",
-      "note": "Maria asked about small charges. We send a report and show where to find them in your account settings."
+      "when": "Dec 8",
+      "note": "Maria asked about small charges on Dec 2. We are putting together a report and will show you where to find them in your account settings."
     },
     {
       "id": "t92",
       "area": "Maria Navas brand",
       "task": "Maria Navas website design",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "This week",
-      "note": "Promised on the Dec 2 call."
+      "when": "Dec 8",
+      "note": "Being designed now."
     },
     {
       "id": "t93",
       "area": "Maria Navas brand",
-      "task": "Idea: a members community for agents",
-      "status": "Waiting on you",
-      "owner": "Maria",
-      "when": "Dec 3",
-      "note": "Talked through again on Dec 3. The coaching side will focus on women, especially widows, divorcees and educators, without turning anyone away. Members would not be able to message or share contacts with each other. Waiting on Maria's go-ahead."
+      "task": "Paid community for agents",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Not scheduled yet",
+      "note": "We are building a paid members community for agents under the Maria Navas brand, with daily posts and group training calls. Members will not be able to message or share contacts with each other."
     },
     {
       "id": "t94",
       "area": "Fix first",
       "task": "Training videos and handover for Yilian",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "After the build",
+      "when": "Dec 8",
       "note": "From the Dec 2 and Dec 3 calls: Meghan shows Yilian how to use Google Workspace and move files into Google Drive, plus short videos showing where everything lives and the photo tool for new seasonal photos of Maria."
     },
     {
@@ -857,9 +857,9 @@
       "id": "t97",
       "area": "Fix first",
       "task": "New Facebook and Instagram pages for Florida Retirement Strategies",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "From the Dec 3 call",
+      "when": "Dec 8",
       "note": "Set up under your new business email. Maria's personal pages stay and link to the business."
     }
   ],
