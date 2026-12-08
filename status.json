@@ -1,10 +1,10 @@
 {
   "summary": {
-    "updated_at": "Wed, Dec 2, 1:10 PM ET",
-    "headline": "Your Google Workspace is set up, and your first ads and the automatic newsletter are ready to review on Thursday's call.",
-    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, your texting is approved and Google Workspace is set up. Next: on the Dec 3 call we go over the first ads and the automatic newsletter, and the Maria Navas website design is coming this week. Still open: the small website changes, cancelling roomvu before Jan 27 and Facebook access from Creative One.",
-    "needs_you": "Maria: think over the agent community idea before Thursday's call, register the DBA and book a photo shoot after your trip. Yilian: accept the Slack invite in your email, remove Summit Life and update Maria's photos, signature and logo everywhere, and send Maria's own photos for the newsletter.",
-    "next_call": "Thu, Dec 3, 10:30 AM ET (9:30 AM CT)."
+    "updated_at": "Tue, Dec 8, 10:50 AM ET",
+    "headline": "Your new email and ads are ready, and the ads come to you for feedback next.",
+    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, texting is approved and your new Google Workspace email is set up. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, and we build the Spanish edition of The Weekly. Still open: new Facebook and Instagram pages, review requests, the small website changes and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: send the English and Spanish voice recordings, pick a holiday calendar for your booking page and let us know about the agent community idea. Yilian: move your industry newsletters to the new business email, accept the Slack invite and remove Summit Life and update Maria's photos everywhere.",
+    "next_call": "Thu, Dec 10, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
     {
@@ -164,10 +164,10 @@
       "id": "t18",
       "area": "Newsletter and content",
       "task": "Spanish edition of the newsletter",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "After the English edition",
-      "note": "Written in Spanish from the start, not translated."
+      "when": "Dec 3",
+      "note": "Agreed on Dec 3: everything goes out in English and Spanish. Readers will pick English or Spanish, and can unsubscribe from one without losing the other. Meghan is working out how, so it may not be ready for the Dec 8 issue."
     },
     {
       "id": "t19",
@@ -184,8 +184,8 @@
       "task": "Export roomvu data and cancel",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 26",
-      "note": "Nov 25: roomvu confirmed your newsletter emails are turned off, so nothing more goes out from roomvu. Maria forwarded their reply on Nov 26. Next: cancel the account or turn off its renewal before Jan 27."
+      "when": "Dec 4",
+      "note": "Nov 25: roomvu confirmed your newsletter emails are turned off. Dec 4: Maria forwarded a roomvu notice that it still has 3 social posts scheduled for Dec 7 to 13. Next: turn off roomvu's posts and cancel the account or its renewal before Jan 27."
     },
     {
       "id": "t22",
@@ -247,7 +247,7 @@
       "task": "AI phone assistant and missed-call text back",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Waiting on Maria's answer",
+      "when": "Nov 30",
       "note": "Texting was approved on Nov 26 and your new number, (786) 404-9960, is ready. Maria answered Nov 30: callers can choose the AI assistant or her cell. Dec 2: Maria keeps her own cell number. Calls can be made through the phone app or recorded on her regular phone and saved to the client's notes."
     },
     {
@@ -382,8 +382,8 @@
       "task": "Client reviews and Google Business Profile",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 5",
-      "note": "Confirmed by email on Oct 29: a simple way to ask clients for reviews, plus your Google Business Profile. Nov 5: we will ask for reviews when a policy is delivered."
+      "when": "Dec 3",
+      "note": "Agreed on Dec 3: when a client signs, they get an email asking about their experience, and reviews show on your website. Maria agreed we don't filter out lower ratings, since answering them openly builds trust. A plan for watching and answering reviews comes with it."
     },
     {
       "id": "t41",
@@ -499,8 +499,8 @@
       "task": "Record 30 to 35 minutes of reading out loud",
       "status": "Waiting on you",
       "owner": "Maria",
-      "when": "Any time",
-      "note": "For your video presenter in the free webinar."
+      "when": "Dec 7",
+      "note": "Maria said on Dec 3 she would record it that week. Dec 7: Yilian said Maria is recording now. We need one in English and one in Spanish, sent as the original phone files."
     },
     {
       "id": "t86",
@@ -688,8 +688,8 @@
       "task": "Social media plan for both brands",
       "status": "Not started",
       "owner": "Meghan Donnelly",
-      "when": "Not scheduled yet",
-      "note": "Lifestyle-first content for Florida Retirement Strategies and Maria's personal brand, based on research into what works."
+      "when": "Dec 3",
+      "note": "Needed now that ads are close: people check your Facebook page before they reach out. We start with short previews of The Weekly that lead people to sign up. Dec 3: Maria suggested posting on Nextdoor too."
     },
     {
       "id": "t76",
@@ -769,8 +769,8 @@
       "task": "Facebook ads for new clients and agent recruiting",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 3 call",
-      "note": "Maria asked on Nov 25. Dec 2: the plan is set. Three groups of people: those who don't know you yet see helpful videos and your free retirement guide, people who showed interest but haven't booked get follow-up ads, and anyone who missed or didn't book a call is invited straight to booking. We set the audiences by hand and keep only the ads that work after about a week. Ad examples come to you on the Dec 3 call."
+      "when": "Dec 3",
+      "note": "Shown on the Dec 3 call: three rounds of ads in English and Spanish, all leading to your free 10-step guide and the 15-minute call. Every ad carries your disclaimer and was checked against Facebook's ad rules. Next: Andrea reviews the Spanish versions, then all the ads come to you for feedback. English ads go first, and Spanish video ads follow once Maria's Spanish recording is ready. Ads show to people 55 and up, and the first ads may ask how much someone has saved, as Maria suggested."
     },
     {
       "id": "t87",
@@ -778,8 +778,8 @@
       "task": "Google Workspace set up",
       "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 2",
-      "note": "Set up and ready to use, with email on your new website address. We walk you through it on the Dec 3 call. Your files will live in Google Drive and GHL, connected."
+      "when": "Dec 3",
+      "note": "Shown on the Dec 3 call. maria@floridaretirementstrategies.com and Maria's address on mariainavas.com both arrive in one inbox, connected to GHL and Google Meet. Email folders and Google Drive folders are set up. Your personal Gmail can stay personal."
     },
     {
       "id": "t88",
@@ -832,8 +832,8 @@
       "task": "Idea: a members community for agents",
       "status": "Waiting on you",
       "owner": "Maria",
-      "when": "Dec 3 call",
-      "note": "Shared on Dec 2: a members community with daily posts and group training calls, with one-on-one time as an extra. Members would not be able to message or share contacts with each other. Maria is thinking it over for the Dec 3 call."
+      "when": "Dec 3",
+      "note": "Talked through again on Dec 3. The coaching side will focus on women, especially widows, divorcees and educators, without turning anyone away. Members would not be able to message or share contacts with each other. Waiting on Maria's go-ahead."
     },
     {
       "id": "t94",
@@ -842,15 +842,42 @@
       "status": "Not started",
       "owner": "Meghan Donnelly",
       "when": "After the build",
-      "note": "From the Dec 2 call: short videos showing where everything lives and how it works, plus the photo tool so Yilian can make new seasonal photos of Maria. Training calls with Yilian may start after the Dec 3 call."
+      "note": "From the Dec 2 and Dec 3 calls: Meghan shows Yilian how to use Google Workspace and move files into Google Drive, plus short videos showing where everything lives and the photo tool for new seasonal photos of Maria."
+    },
+    {
+      "id": "t95",
+      "area": "From you",
+      "task": "Pick the holiday calendar to block on your booking page",
+      "status": "Waiting on you",
+      "owner": "Maria",
+      "when": "From the Dec 3 call",
+      "note": "Once you pick one, holidays are blocked off automatically. Calls stay on Tuesdays and Thursdays."
+    },
+    {
+      "id": "t96",
+      "area": "From you",
+      "task": "Move your industry newsletters to your new business email",
+      "status": "Waiting on you",
+      "owner": "Yilian",
+      "when": "From the Dec 3 call",
+      "note": "Resubscribe them with maria@floridaretirementstrategies.com. They land in the Industry News folder and feed The Weekly."
+    },
+    {
+      "id": "t97",
+      "area": "Fix first",
+      "task": "New Facebook and Instagram pages for Florida Retirement Strategies",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "From the Dec 3 call",
+      "note": "Set up under your new business email. Maria's personal pages stay and link to the business."
     }
   ],
   "dates": [
     {
-      "id": "d8",
-      "date": "2026-12-03",
+      "id": "d10",
+      "date": "2026-12-10",
       "label": "Weekly call",
-      "detail": "10:30 AM ET (9:30 AM CT). First ad examples and the automatic newsletter"
+      "detail": "10:30 AM ET (9:30 AM CT)"
     },
     {
       "id": "d4",
