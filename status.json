@@ -1,8 +1,8 @@
 {
   "summary": {
-    "updated_at": "Tue, Dec 8, 11:00 AM ET",
+    "updated_at": "Tue, Dec 8, 12:30 PM ET",
     "headline": "Your new email and ads are ready, and the ads come to you for feedback next.",
-    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, texting is approved and your new Google Workspace email is set up. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, and we build the Spanish edition of The Weekly. Still open: new Facebook and Instagram pages, review requests, the small website changes and cancelling roomvu before Jan 27.",
+    "body": "Done: the website is live in English and Spanish with pages for anyone retiring and for current clients, The Weekly goes out every Tuesday, booking reminders and follow-up are live and your new Google Workspace email is set up. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, and we build the Spanish edition of The Weekly. Still open: a 45-minute review calendar for current clients, new Facebook and Instagram pages, review requests and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: send the English and Spanish voice recordings, pick a holiday calendar for your booking page and let us know about the agent community idea. Yilian: move your industry newsletters to the new business email, accept the Slack invite and remove Summit Life and update Maria's photos everywhere.",
     "next_call": "Thu, Dec 10, 10:30 AM ET (9:30 AM CT)."
   },
@@ -92,10 +92,10 @@
       "id": "t10",
       "area": "Fix first",
       "task": "Not affiliated with the Florida Retirement System line",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Nov 17",
-      "note": "Now in the newsletter footer and on your new website."
+      "when": "Dec 8",
+      "note": "Checked Dec 8: on every page of your website and in the footer of The Weekly."
     },
     {
       "id": "t11",
@@ -128,10 +128,10 @@
       "id": "t14",
       "area": "Newsletter and content",
       "task": "Newsletter assistant built inside your GHL",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Dec 8",
-      "note": "It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own. The Weekly went out on Dec 1 and again this morning, Dec 8. The automatic weekly run is being finished."
+      "note": "The Weekly went out Nov 24, Dec 1 and Dec 8. It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own."
     },
     {
       "id": "t15",
@@ -236,10 +236,10 @@
       "id": "t26",
       "area": "Booking and follow-up",
       "task": "Appointment reminders and no-show follow-up",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Nov 24",
-      "note": "Confirmation, reminders 24 hours, 1 hour and 5 minutes before, a thank-you after the call, and up to 3 messages offering a new time after a missed call. The emails were refreshed on Nov 24 and run with the new website."
+      "note": "Live: confirmation, reminders, a thank-you after the call, a new-time offer after a missed call and a rebooking message after a cancellation."
     },
     {
       "id": "t27",
@@ -254,10 +254,10 @@
       "id": "t28",
       "area": "Booking and follow-up",
       "task": "Lead and client follow-up journeys",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Nov 24",
-      "note": "Nov 5: the first new-lead follow-up is built: ads and posts in English and Spanish lead to a short form and a booked call. Nov 9: Maria sent the text messages she already uses. Nov 23: the free guide and booking page went live on the website. Nov 24: the phone number on the form is now required, as Maria asked."
+      "when": "Dec 2",
+      "note": "Live: the free guide, the booking page and the follow-up after someone books. The ads and the messages that send the guide are on their own task."
     },
     {
       "id": "t55",
@@ -274,17 +274,17 @@
       "task": "Separate booking for current clients",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 30",
-      "note": "Current clients get their own booking form on the new website for annual reviews, life changes and general check-ins, instead of the 15-minute intro call for new people. Maria answered Nov 30: these calls are 45 minutes."
+      "when": "Dec 8",
+      "note": "Checked Dec 8: the new Current Clients page is live, but Schedule my review still opens the 15-minute intro booking. Next: a 45-minute review calendar, as Maria asked on Nov 30."
     },
     {
       "id": "t29",
       "area": "Maria Navas brand",
       "task": "Brand voice from your interviews and videos",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Dec 3",
-      "note": "First version built from your interview and one YouTube video. Dec 3: the coaching side will speak especially to women, like widows, divorcees and educators, without turning anyone away."
+      "note": "Built from your interviews, videos and our calls. It is used for the website, The Weekly and the ads."
     },
     {
       "id": "t30",
@@ -479,10 +479,10 @@
       "id": "t52",
       "area": "Fix first",
       "task": "Admin access to your Facebook page and ad account",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Nov 17",
-      "note": "Creative One replied that the request is with their operations team. Maria forwarded their reply on Nov 17. Still waiting for access."
+      "when": "Dec 3",
+      "note": "No longer needed. Decided on Dec 3: we set up new Facebook and Instagram pages for Florida Retirement Strategies instead."
     },
     {
       "id": "t53",
@@ -524,10 +524,10 @@
       "id": "t57",
       "area": "From you",
       "task": "Send any saved Home, About or Events pages and your logo",
-      "status": "Waiting on you",
+      "status": "Done",
       "owner": "Maria and Yilian",
-      "when": "Any time",
-      "note": "These were not in the web archive. Upload them to the shared Google Drive if you have them."
+      "when": "Nov 23",
+      "note": "No longer needed. The new website is live without them."
     },
     {
       "id": "t58",
@@ -587,10 +587,10 @@
       "id": "t64",
       "area": "Maria Navas brand",
       "task": "Brand board: colors, fonts and photo style",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Nov 16",
-      "note": "Maria picked Honey and Rose on Nov 16. Social posts and everything else will be built from it."
+      "note": "Maria picked Honey and Rose on Nov 16. It is used on your website, the guide and the ads."
     },
     {
       "id": "t65",
@@ -665,15 +665,6 @@
       "note": "Dec 2: Maria asked Yilian to remove Summit Life from everything and update Maria's photos and signature page everywhere. Also the new website link and logo, your Google Business Profile and carrier profiles. We update the social accounts once their logins are in the password vault."
     },
     {
-      "id": "t73",
-      "area": "Newsletter and content",
-      "task": "Thanksgiving greeting email",
-      "status": "Not started",
-      "owner": "Meghan Donnelly",
-      "when": "Nov 26",
-      "note": "A standalone holiday graphic with a note that you are off for the weekend. It did not go out for Thanksgiving."
-    },
-    {
       "id": "t74",
       "area": "From you",
       "task": "Add carrier and social media logins to the password vault",
@@ -740,10 +731,10 @@
       "id": "t81",
       "area": "Fix first",
       "task": "Website updates from your Nov 24 notes",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 2",
-      "note": "Done: the error you found is fixed, the phone number on the form is required and the About page has its own photo. Next: Maria asked on Dec 2 to keep Florida educators front and center without turning anyone else away, like firefighters, police officers, and clients' grown children. Also a reschedule link on the booking thank-you page."
+      "when": "Dec 8",
+      "note": "Checked Dec 8: the new Getting Ready to Retire page says you don't have to be a teacher, and welcomes public employees, people in the private sector and the self-employed. The error is fixed, the phone number is required and the About page has its own photo."
     },
     {
       "id": "t82",
