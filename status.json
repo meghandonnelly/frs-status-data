@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "Tue, Dec 8, 10:50 AM ET",
+    "updated_at": "Tue, Dec 8, 11:00 AM ET",
     "headline": "Your new email and ads are ready, and the ads come to you for feedback next.",
     "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, texting is approved and your new Google Workspace email is set up. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, and we build the Spanish edition of The Weekly. Still open: new Facebook and Instagram pages, review requests, the small website changes and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: send the English and Spanish voice recordings, pick a holiday calendar for your booking page and let us know about the agent community idea. Yilian: move your industry newsletters to the new business email, accept the Slack invite and remove Summit Life and update Maria's photos everywhere.",
@@ -130,8 +130,8 @@
       "task": "Newsletter assistant built inside your GHL",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 2",
-      "note": "It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own. Dec 2: the process is proven after the first issues, and the automatic weekly run is being finished. We show you how it works on the Dec 3 call."
+      "when": "Dec 8",
+      "note": "It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own. The Weekly went out on Dec 1 and again this morning, Dec 8. The automatic weekly run is being finished."
     },
     {
       "id": "t15",
@@ -274,8 +274,8 @@
       "task": "Separate booking for current clients",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Waiting on Maria's answer",
-      "note": "Current clients get their own booking form on the new website for annual reviews, life changes and general check-ins, instead of the 15-minute intro call for new people. Nov 30: we asked Maria how long these calls should be."
+      "when": "Nov 30",
+      "note": "Current clients get their own booking form on the new website for annual reviews, life changes and general check-ins, instead of the 15-minute intro call for new people. Maria answered Nov 30: these calls are 45 minutes."
     },
     {
       "id": "t29",
@@ -283,8 +283,8 @@
       "task": "Brand voice from your interviews and videos",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov",
-      "note": "First version built from your interview and one YouTube video."
+      "when": "Dec 3",
+      "note": "First version built from your interview and one YouTube video. Dec 3: the coaching side will speak especially to women, like widows, divorcees and educators, without turning anyone away."
     },
     {
       "id": "t30",
@@ -553,8 +553,8 @@
       "task": "New website address: floridaretirementstrategies.com",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 28",
-      "note": "Your full website is live here since Nov 23. Checked Nov 28: flretirementsolutions.com and www.flretirementsolutions.com both forward here. Next: the short \"fl\" version, flretirementstrategies.com, does not load yet and will point here too."
+      "when": "Dec 8",
+      "note": "Your full website is live here since Nov 23. Checked Dec 8: flretirementsolutions.com and www.flretirementsolutions.com both forward here. Next: the short \"fl\" version, flretirementstrategies.com, still does not load and will point here too."
     },
     {
       "id": "t61",
@@ -887,6 +887,33 @@
     }
   ],
   "decisions": [
+    {
+      "id": "k25",
+      "date": "2026-12-03",
+      "area": "Reviews",
+      "decision": "Ask all clients for reviews, without filtering out unhappy ones, and answer any negative review openly.",
+      "decided_by": "Maria",
+      "source": "Dec 3 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/0lupUv-dUNNrqLuKByYBU6dKuHdjm9mZaMdfrma-AY0"
+    },
+    {
+      "id": "k24",
+      "date": "2026-12-03",
+      "area": "Ads",
+      "decision": "English ads start first. Spanish video ads follow once the Spanish videos are ready.",
+      "decided_by": "Maria and Yilian",
+      "source": "Dec 3 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/0lupUv-dUNNrqLuKByYBU6dKuHdjm9mZaMdfrma-AY0"
+    },
+    {
+      "id": "k23",
+      "date": "2026-12-03",
+      "area": "Content",
+      "decision": "Everything goes out in English and Spanish, including The Weekly. Readers pick their language.",
+      "decided_by": "Maria and Meghan",
+      "source": "Dec 3 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/0lupUv-dUNNrqLuKByYBU6dKuHdjm9mZaMdfrma-AY0"
+    },
     {
       "id": "k22",
       "date": "2026-12-02",
