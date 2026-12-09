@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Wed, Dec 9, 12:55 PM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, and the new ads come to you for feedback next.",
-    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, booking reminders and follow-up are live, your new Google Workspace email is set up and mariainavas.com is yours. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, plus new Facebook and Instagram pages and the Maria Navas website design. Still open: a review calendar for current clients, the phone assistant, the Spanish edition of The Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: send the English and Spanish voice recordings and pick a holiday calendar for your booking page. Yilian: move your industry newsletters to the new business email and remove Summit Life and update Maria's photos everywhere. Creative One still needs to give us access to your Facebook page.",
+    "updated_at": "Wed, Dec 9, 6:00 PM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, and work on the Maria Navas brand and agent community is underway.",
+    "body": "Done: the website is live in English and Spanish, The Weekly goes out every Tuesday, booking reminders and follow-up are live, your new Google Workspace email is set up and mariainavas.com is yours. Next: Andrea checks the Spanish ads, then all the ads come to you for feedback, plus new Facebook and Instagram pages, the Maria Navas website and the agent community. Still open: a review calendar for current clients, the phone assistant, the Spanish edition of The Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: send the English and Spanish voice recordings and pick a holiday calendar for your booking page. Maria and Yilian: reply to our Dec 9 email about what agents get when they join your team. Yilian: move your industry newsletters to the new business email and remove Summit Life and update Maria's photos everywhere. Creative One still needs to give us access to your Facebook page.",
     "next_call": "Thu, Dec 10, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -814,17 +814,17 @@
       "task": "Maria Navas website design",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 8",
-      "note": "Being designed now."
+      "when": "Dec 9",
+      "note": "Being designed now. Dec 9: the website copy is being written."
     },
     {
       "id": "t93",
       "area": "Maria Navas brand",
       "task": "Paid community for agents",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Not scheduled yet",
-      "note": "We are building a paid members community for agents under the Maria Navas brand, with daily posts and group training calls. Members will not be able to message or share contacts with each other."
+      "when": "Dec 9",
+      "note": "We are building a paid members community for agents under the Maria Navas brand, with daily posts and group training calls. Members will not be able to message or share contacts with each other. Dec 9: we asked what agents get when they join your team, and Yilian answered: knowledge, since you have already made the mistakes and done the research."
     },
     {
       "id": "t94",
