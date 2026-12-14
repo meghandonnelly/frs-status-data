@@ -1,8 +1,8 @@
 {
   "summary": {
-    "updated_at": "Mon, Dec 14, 9:00 AM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, and the Maria Navas website and agent community are taking shape.",
-    "body": "Done: the website in English and Spanish, The Weekly every Tuesday, booking reminders and follow-up, Google Workspace and mariainavas.com. Next: a clean-up of your contact fields, the new Facebook and Instagram pages, the Maria Navas logo, website and community, and the first text and image ads. Still open: a review calendar for current clients, birthday and anniversary emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "updated_at": "Mon, Dec 14, 1:10 PM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, the Dec 15 issue is approved, and the Maria Navas website and agent community are taking shape.",
+    "body": "Done: the website in English and Spanish, The Weekly every Tuesday (Maria approved the Dec 15 issue), booking reminders and follow-up, Google Workspace and mariainavas.com. Next: the Dec 22 holiday issue with your office hours, a clean-up of your contact fields, the new Facebook and Instagram pages, the Maria Navas logo, website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: confirm your logo pick, send the English recording, the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: share your logo pick, send the client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
     "next_call": "Thu, Dec 17, 10:30 AM ET (9:30 AM CT)."
   },
@@ -130,8 +130,8 @@
       "task": "Newsletter assistant built inside your GHL",
       "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 8",
-      "note": "The Weekly went out Nov 24, Dec 1 and Dec 8. It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own."
+      "when": "Dec 14",
+      "note": "The Weekly went out Nov 24, Dec 1 and Dec 8, and Maria approved the Dec 15 issue on Dec 14. It finds the news, writes each issue in Maria's voice and saves a draft for approval. Nothing goes to subscribers on its own."
     },
     {
       "id": "t15",
@@ -220,8 +220,8 @@
       "task": "New-client thank-you and anniversary reminders",
       "status": "Not started",
       "owner": "Meghan Donnelly",
-      "when": "From the Dec 10 call",
-      "note": "Dec 10: Maria asked when birthday and anniversary emails start. We will write them and send them to you for approval."
+      "when": "Dec 14",
+      "note": "Dec 10: Maria asked when birthday and anniversary emails start. Dec 14: Maria asked for birthday and policy issue date emails to go out every day, on each person's date. We will write them and send them to you for approval."
     },
     {
       "id": "t25",
@@ -987,6 +987,15 @@
       "owner": "Maria and Yilian",
       "when": "Dec 14",
       "note": "Six options were emailed on Dec 13. Maria replied with options 1 and 2. Meghan asked on Dec 14 if that means the Maria lettering from 1 and the Navas lettering from 2. Yilian, we would love your pick too."
+    },
+    {
+      "id": "t112",
+      "area": "Newsletter and content",
+      "task": "Holiday office hours in the Dec 22 issue of The Weekly",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 22 issue",
+      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us."
     }
   ],
   "dates": [
@@ -997,10 +1006,22 @@
       "detail": "10:30 AM ET (9:30 AM CT)"
     },
     {
+      "id": "d13",
+      "date": "2026-12-22",
+      "label": "Holiday issue of The Weekly",
+      "detail": "Lets readers know the office is closed Dec 24 to Jan 6"
+    },
+    {
       "id": "d12",
       "date": "2026-12-24",
       "label": "Weekly call",
       "detail": "10:30 AM ET (9:30 AM CT)"
+    },
+    {
+      "id": "d14",
+      "date": "2026-12-24",
+      "label": "Office closed for the holidays",
+      "detail": "Closed Dec 24 through Jan 6"
     },
     {
       "id": "d4",
