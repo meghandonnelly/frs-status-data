@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Mon, Dec 14, 1:10 PM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, the Dec 15 issue is approved, and the Maria Navas website and agent community are taking shape.",
-    "body": "Done: the website in English and Spanish, The Weekly every Tuesday (Maria approved the Dec 15 issue), booking reminders and follow-up, Google Workspace and mariainavas.com. Next: the Dec 22 holiday issue with your office hours, a clean-up of your contact fields, the new Facebook and Instagram pages, the Maria Navas logo, website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: confirm your logo pick, send the English recording, the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: share your logo pick, send the client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
+    "updated_at": "Mon, Dec 14, 6:00 PM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, the Dec 15 issue is approved, and Maria picked her new Maria Navas logo.",
+    "body": "Done: the website in English and Spanish, The Weekly every Tuesday (Maria approved the Dec 15 issue), booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and the Maria Navas logo. Next: the Dec 22 holiday issue with your office hours, the new logo in Maria's email signatures, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
     "next_call": "Thu, Dec 17, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -499,8 +499,8 @@
       "task": "Record 30 to 35 minutes of reading out loud",
       "status": "Waiting on you",
       "owner": "Maria",
-      "when": "Dec 10",
-      "note": "Maria sent the Spanish recording on Dec 10 and we have it. The English recording is still on its way. We need the original phone file."
+      "when": "Dec 14",
+      "note": "Maria sent the Spanish recording on Dec 10 and we have it. The email with the English recording arrived without the file attached, so please send it again. We need the original phone file."
     },
     {
       "id": "t86",
@@ -815,7 +815,7 @@
       "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Dec 14",
-      "note": "Maria saw the new draft on the Dec 10 call and loved it. Dec 13: we sent six logo options. Maria likes parts of options 1 and 2, and we are checking with her which parts. Next: an updated About section and the free training video. Each menu item gets its own page, in English and Spanish."
+      "note": "Maria saw the new draft on the Dec 10 call and loved it. Dec 14: Maria picked her logo, the Maria lettering from option 1 with the Navas lettering from option 2. Next: an updated About section and the free training video. Each menu item gets its own page, in English and Spanish."
     },
     {
       "id": "t93",
@@ -859,8 +859,8 @@
       "task": "New Facebook and Instagram pages for Florida Retirement Strategies",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 11",
-      "note": "Dec 10: the new Facebook page for Florida Retirement Strategies is created and Instagram is being set up. We will give you access to both. Dec 11: we are building a new page because we do not have full access to the old one. Maria's personal pages stay personal."
+      "when": "Dec 14",
+      "note": "Dec 14: the new Facebook page for Florida Retirement Strategies is live with your logo and cover photo. Instagram is being set up, and we will give you access to both. We built new pages because we do not have full access to the old one. Maria's personal pages stay personal."
     },
     {
       "id": "t98",
@@ -904,8 +904,8 @@
       "task": "Add the Summit Life and Creative One logins to the password vault",
       "status": "Waiting on you",
       "owner": "Yilian",
-      "when": "From the Dec 10 call",
-      "note": "So we can bring Summit's training materials into your agent community in your brand."
+      "when": "Dec 14",
+      "note": "So we can bring Summit's training materials into your agent community in your brand. Meghan sent a reminder on Dec 14."
     },
     {
       "id": "t103",
@@ -913,8 +913,8 @@
       "task": "Send the DROP list, the Dade, Broward and Collier employee lists, and the agents list",
       "status": "Waiting on you",
       "owner": "Yilian",
-      "when": "From the Dec 10 call",
-      "note": "Maria listed these on Dec 10. They get loaded after the contact clean-up."
+      "when": "Dec 14",
+      "note": "Maria listed these on Dec 10. They get loaded after the contact clean-up. Meghan sent a reminder on Dec 14."
     },
     {
       "id": "t104",
@@ -922,8 +922,8 @@
       "task": "Give Meghan access to Dropbox",
       "status": "Waiting on you",
       "owner": "Yilian",
-      "when": "From the Dec 10 call",
-      "note": "Dropbox signs in through Maria's personal Google account, so Meghan cannot get in yet. Once in, files move into your organized Google Drive."
+      "when": "Dec 14",
+      "note": "Dropbox signs in through Maria's personal Google account, so Meghan cannot get in yet. Once in, files move into your organized Google Drive. Meghan sent a reminder on Dec 14."
     },
     {
       "id": "t105",
@@ -983,10 +983,10 @@
       "id": "t111",
       "area": "From you",
       "task": "Pick a logo for the Maria Navas brand",
-      "status": "Waiting on you",
-      "owner": "Maria and Yilian",
+      "status": "Done",
+      "owner": "Maria",
       "when": "Dec 14",
-      "note": "Six options were emailed on Dec 13. Maria replied with options 1 and 2. Meghan asked on Dec 14 if that means the Maria lettering from 1 and the Navas lettering from 2. Yilian, we would love your pick too."
+      "note": "Maria confirmed on Dec 14: the Maria lettering from option 1 with the Navas lettering from option 2. We sent the combined logo and Maria said it is perfect."
     },
     {
       "id": "t112",
@@ -996,6 +996,24 @@
       "owner": "Meghan Donnelly",
       "when": "Dec 22 issue",
       "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us."
+    },
+    {
+      "id": "t113",
+      "area": "Maria Navas brand",
+      "task": "Add the new logo to Maria's email signatures",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 14",
+      "note": "Maria asked on Dec 14 for the new Maria Navas logo in all her signatures."
+    },
+    {
+      "id": "t114",
+      "area": "From you",
+      "task": "Send the original \"Avoid This FRS Mistake\" video file",
+      "status": "Waiting on you",
+      "owner": "Yilian",
+      "when": "Dec 14",
+      "note": "Download it from Maria's YouTube Studio. The YouTube copy is not sharp enough to build Maria's AI video. Once it is in, Maria gets a short link to record a one-minute consent on her webcam."
     }
   ],
   "dates": [
