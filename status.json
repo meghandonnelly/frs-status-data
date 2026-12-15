@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Mon, Dec 14, 6:00 PM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, the Dec 15 issue is approved, and Maria picked her new Maria Navas logo.",
+    "updated_at": "Tue, Dec 15, 9:00 AM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, the Dec 15 issue is approved, and the new Maria Navas logo is on its way into Maria's email signatures.",
     "body": "Done: the website in English and Spanish, The Weekly every Tuesday (Maria approved the Dec 15 issue), booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and the Maria Navas logo. Next: the Dec 22 holiday issue with your office hours, the new logo in Maria's email signatures, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
+    "needs_you": "Maria: confirm which image you want in your email signatures, send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
     "next_call": "Thu, Dec 17, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -1001,10 +1001,10 @@
       "id": "t113",
       "area": "Maria Navas brand",
       "task": "Add the new logo to Maria's email signatures",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Dec 14",
-      "note": "Maria asked on Dec 14 for the new Maria Navas logo in all her signatures."
+      "note": "Maria asked on Dec 14 for the new Maria Navas logo in all her signatures. Meghan replied the same day to check exactly which image she wants, and will add it once Maria confirms."
     },
     {
       "id": "t114",
