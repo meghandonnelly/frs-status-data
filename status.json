@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Tue, Dec 15, 12:55 PM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, Maria approved the Dec 15 issue, and the new Maria Navas logo is on its way into Maria's email signatures.",
-    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and the Maria Navas logo. Maria approved the Dec 15 issue of The Weekly; as of noon today it has not gone out yet. Next: the Dec 22 holiday issue with your office hours, the new logo in Maria's email signatures, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: confirm which image you want in your email signatures, send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
+    "updated_at": "Tue, Dec 15, 6:00 PM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, the Dec 15 issue of The Weekly went out today, and Maria picked the photo for her new email signatures.",
+    "body": "Done: the website in English and Spanish, The Weekly (the Dec 15 issue went out today), booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and the Maria Navas logo. Next: the Dec 22 holiday issue with your office hours, Maria's new email signatures, your new name in the missed-call text, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
     "next_call": "Thu, Dec 17, 10:30 AM ET (9:30 AM CT)."
   },
   "tasks": [
@@ -131,7 +131,7 @@
       "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Dec 15",
-      "note": "The Weekly went out Nov 24, Dec 1 and Dec 8, and Maria approved the Dec 15 issue on Dec 14. Checked Dec 15 at noon: the Dec 15 issue has not gone out yet. Each issue is written in Maria's voice and saved as a draft for approval. Nothing goes to subscribers on its own."
+      "note": "The Weekly went out Nov 24, Dec 1, Dec 8 and Dec 15. Maria approved the Dec 15 issue on Dec 14 and it went out the afternoon of Dec 15. Each issue is written in Maria's voice and saved as a draft for approval. Nothing goes to subscribers on its own."
     },
     {
       "id": "t15",
@@ -1003,8 +1003,8 @@
       "task": "Add the new logo to Maria's email signatures",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 14",
-      "note": "Maria asked on Dec 14 for the new Maria Navas logo in all her signatures. Meghan replied the same day to check exactly which image she wants, and will add it once Maria confirms."
+      "when": "Dec 15",
+      "note": "Maria asked on Dec 14 for the new Maria Navas logo in all her signatures. Dec 15: Maria confirmed the image she wants, her desk photo in the black and white suit. Next: add it to her signatures with the new logo."
     },
     {
       "id": "t114",
@@ -1014,6 +1014,15 @@
       "owner": "Yilian",
       "when": "Dec 14",
       "note": "Download it from Maria's YouTube Studio. The YouTube copy is not sharp enough to build Maria's AI video. Once it is in, Maria gets a short link to record a one-minute consent on her webcam."
+    },
+    {
+      "id": "t115",
+      "area": "Booking and follow-up",
+      "task": "Missed-call text uses your new name",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 15",
+      "note": "Maria asked on Dec 15: the automatic text sent after a missed call still says Florida Retirement Solutions. It will be changed to Florida Retirement Strategies."
     }
   ],
   "dates": [
