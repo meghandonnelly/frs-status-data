@@ -1,8 +1,8 @@
 {
   "summary": {
-    "updated_at": "Wed, Dec 16, 1:00 PM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, Maria is now connected with Mitchell Underwood for health insurance questions, and the Dec 22 holiday issue is being drafted for your approval.",
-    "body": "Done: the website in English and Spanish, The Weekly (the Dec 15 issue went out on Tuesday), booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, the Maria Navas logo and the introduction to Mitchell Underwood. Next: the Dec 22 holiday issue with your office hours, Maria's new email signatures, your new name in the missed-call text, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "updated_at": "Wed, Dec 16, 6:00 PM ET",
+    "headline": "Your website, booking follow-up and weekly newsletter are live, and the Dec 22 holiday issue is drafted and being checked before it comes to you for approval.",
+    "body": "Done: the website in English and Spanish, The Weekly (the Dec 15 issue went out on Tuesday), booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, the Maria Navas logo and the introduction to Mitchell Underwood. Next: the Dec 22 holiday issue with your office hours, Maria's new email signatures, your new name in the missed-call text and on Maria's LinkedIn, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, daily birthday and issue date emails, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
     "next_call": "Thu, Dec 17, 10:30 AM ET (9:30 AM CT)."
   },
@@ -994,8 +994,8 @@
       "task": "Holiday office hours in the Dec 22 issue of The Weekly",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 22 issue",
-      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us. Dec 16: Maria shared a holiday newsletter she likes, and we are using it as inspiration for this issue. A draft comes to you for approval before it goes out on Tuesday."
+      "when": "Dec 16",
+      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us. Dec 16: Maria shared a holiday newsletter she likes and said it is perfect to recreate it for your readers. The holiday issue is drafted and being checked. It comes to you for approval before it goes out on Tuesday, Dec 22."
     },
     {
       "id": "t113",
@@ -1023,6 +1023,15 @@
       "owner": "Meghan Donnelly",
       "when": "Dec 15",
       "note": "Maria asked on Dec 15: the automatic text sent after a missed call still says Florida Retirement Solutions. It will be changed to Florida Retirement Strategies."
+    },
+    {
+      "id": "t116",
+      "area": "Fix first",
+      "task": "Update Maria's LinkedIn photo and company name",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 16",
+      "note": "Maria asked on Dec 16: her LinkedIn profile still shows Florida Retirement Solutions and an older photo. Both get updated to Florida Retirement Strategies and her current photo."
     }
   ],
   "dates": [
