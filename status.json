@@ -1,8 +1,8 @@
 {
   "summary": {
-    "updated_at": "Thu, Dec 17, 12:55 PM ET",
-    "headline": "Your website, booking follow-up and The Weekly are live, and today's call set the next steps for birthday and review emails, your client list and the phone assistant.",
-    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, and the 30-minute plan review calendar, fixed on today's call. Next: the Dec 22 holiday issue and a Dec 29 issue, the birthday and review reminder emails, a client list for you to check so current clients get your emails, a note to everyone about your new name, the phone assistant as a backup, Maria's signatures, and the Maria Navas website and community for you to look over. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "updated_at": "Thu, Dec 17, 5:55 PM ET",
+    "headline": "Your website, booking follow-up and The Weekly are live, and work has started on your birthday and review emails from today's call.",
+    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, and the 30-minute plan review calendar, fixed on today's call. In progress: the birthday and review reminder emails are built and turn on once your client list is checked, plus the Dec 22 holiday issue, the phone assistant as a backup, Maria's signatures, and the Maria Navas website and community for you to look over. Still open: a Dec 29 issue, a note to everyone about your new name, the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
     "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
@@ -218,10 +218,10 @@
       "id": "t24",
       "area": "Booking and follow-up",
       "task": "New-client thank-you and anniversary reminders",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Dec 17",
-      "note": "Agreed on the Dec 17 call: Maria said to go ahead and send them without approving each one. Birthday emails wish a happy birthday and ask people to update their records if anything has changed. Issue date emails say it is time for a review, with a link to book a 30-minute plan review. They go out every day, on each person's date. Earlier: Maria asked if birthday wishes can also reach her Facebook contacts."
+      "note": "Dec 17: the birthday and issue date email automations are built in your account and being finished. They turn on once your client list is checked, so the right people get them. Agreed on the Dec 17 call: Maria said to go ahead and send them without approving each one. Birthday emails wish a happy birthday and ask people to update their records if anything has changed. Issue date emails say it is time for a review, with a link to book a 30-minute plan review. They go out every day, on each person's date. Earlier: Maria asked if birthday wishes can also reach her Facebook contacts."
     },
     {
       "id": "t25",
