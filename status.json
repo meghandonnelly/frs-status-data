@@ -1,10 +1,10 @@
 {
   "summary": {
-    "updated_at": "Thu, Dec 17, 9:00 AM ET",
-    "headline": "Your website, booking follow-up and weekly newsletter are live, and Maria has seen the Dec 22 holiday issue and likes it.",
-    "body": "Done: the website in English and Spanish, The Weekly (the Dec 15 issue went out on Tuesday), booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, the Maria Navas logo and the introduction to Mitchell Underwood. Next: the Dec 22 holiday issue goes out Tuesday, then the birthday, anniversary and review reminder emails Maria asked for, Maria's new email signatures, your new name in the missed-call text and on Maria's LinkedIn, a clean-up of your contact fields, Instagram, the Maria Navas website and community, and the first text and image ads. Still open: a review calendar for current clients, the phone assistant, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: send the English recording again (the file was missing), the list of missing contact fields, the list of insurance companies you work with, and pick a holiday calendar for your booking page. Yilian: send the original FRS video file, your client reviews, the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox. Maria and Yilian: pick the video for the free agent training.",
-    "next_call": "Thu, Dec 17, 10:30 AM ET (9:30 AM CT)."
+    "updated_at": "Thu, Dec 17, 12:55 PM ET",
+    "headline": "Your website, booking follow-up and The Weekly are live, and today's call set the next steps for birthday and review emails, your client list and the phone assistant.",
+    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, and the 30-minute plan review calendar, fixed on today's call. Next: the Dec 22 holiday issue and a Dec 29 issue, the birthday and review reminder emails, a client list for you to check so current clients get your emails, a note to everyone about your new name, the phone assistant as a backup, Maria's signatures, and the Maria Navas website and community for you to look over. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the DROP and employee lists, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
+    "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
   "tasks": [
     {
@@ -220,8 +220,8 @@
       "task": "New-client thank-you and anniversary reminders",
       "status": "Not started",
       "owner": "Meghan Donnelly",
-      "when": "Dec 16",
-      "note": "Dec 10: Maria asked when birthday and anniversary emails start. Dec 14: Maria asked for birthday and policy issue date emails to go out every day, on each person's date. Dec 16: Maria asked to turn on the birthday, anniversary and review reminder emails, and asked if birthday wishes can also reach her Facebook contacts. We will write them and send them to you for approval."
+      "when": "Dec 17",
+      "note": "Agreed on the Dec 17 call: Maria said to go ahead and send them without approving each one. Birthday emails wish a happy birthday and ask people to update their records if anything has changed. Issue date emails say it is time for a review, with a link to book a 30-minute plan review. They go out every day, on each person's date. Earlier: Maria asked if birthday wishes can also reach her Facebook contacts."
     },
     {
       "id": "t25",
@@ -247,8 +247,8 @@
       "task": "AI phone assistant and missed-call text back",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Nov 30",
-      "note": "Texting was approved on Nov 26 and your new number, (786) 404-9960, is ready. Maria answered Nov 30: callers can choose the AI assistant or her cell. Dec 2: Maria keeps her own cell number. Calls can be made through the phone app or recorded on her regular phone and saved to the client's notes."
+      "when": "Dec 17",
+      "note": "Dec 17: the assistant is named Bridget and answers as Bridget with Florida Retirement Strategies. She only books appointments and never gives advice. Calls ring Maria's cell first, and Bridget answers only when Maria doesn't pick up or after hours. The caller's name from your contacts shows on Maria's phone. Meghan is testing and fine-tuning it, since today's test offered late-night times. Your number, (786) 404-9960, stays yours."
     },
     {
       "id": "t28",
@@ -274,8 +274,8 @@
       "task": "Separate booking for current clients",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 10",
-      "note": "Checked Dec 10: the new Current Clients page is live, but Schedule my review still opens the 15-minute intro booking. Next: a 45-minute review calendar, as Maria asked on Nov 30."
+      "when": "Dec 17",
+      "note": "Fixed on the Dec 17 call: the 30-minute plan review calendar now books 30-minute calls at the top of the hour on Tuesdays and Thursdays, no same-day booking, up to 30 days out, with every open time showing. Next: link it from the Current Clients page and the issue date emails."
     },
     {
       "id": "t29",
@@ -677,10 +677,10 @@
       "id": "t75",
       "area": "Newsletter and content",
       "task": "Social media plan for both brands",
-      "status": "Not started",
+      "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 10",
-      "note": "Dec 10: Andrea is putting together the content plan for Florida Retirement Strategies and the Maria Navas brand. Maria's quotes become simple posts, and we will test quotes, carousels and short videos to see what works best. Earlier: Maria suggested Nextdoor and sent her list of post topics."
+      "when": "Dec 17",
+      "note": "Dec 17: the social media content strategy for both brands is ready. Maria didn't receive it, so Meghan is sending it again. Maria's quotes become simple posts, and we will test quotes, carousels and short videos to see what works best."
     },
     {
       "id": "t76",
@@ -760,8 +760,8 @@
       "task": "Facebook ads for new clients and agent recruiting",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 10",
-      "note": "Shown on the Dec 3 call: ads in English and Spanish, all leading to your free 10-step guide and the 15-minute call. Every ad carries your disclaimer and was checked against Facebook's ad rules. Dec 10: text and image ads can start now. Video ads with Maria's AI likeness follow once her English recording arrives. Ads will also ask people up front if they prefer English or Spanish."
+      "when": "Dec 17",
+      "note": "Shown on the Dec 3 call: ads in English and Spanish, all leading to your free 10-step guide and the 15-minute call. Every ad carries your disclaimer and was checked against Facebook's ad rules. Dec 17: Maria said yes to starting the text and image ads now, while teachers are on winter break, and adding the video ads later. The ads come to you before they run."
     },
     {
       "id": "t87",
@@ -814,8 +814,8 @@
       "task": "Maria Navas website design",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 14",
-      "note": "Maria saw the new draft on the Dec 10 call and loved it. Dec 14: Maria picked her logo, the Maria lettering from option 1 with the Navas lettering from option 2. Next: an updated About section and the free training video. Each menu item gets its own page, in English and Spanish."
+      "when": "Dec 17",
+      "note": "Maria loved the draft on Dec 10 and picked her logo on Dec 14. Dec 17: the site with the new logo is going up now so you can look it over closely. It goes live once you are happy with it. Each menu item gets its own page, in English and Spanish."
     },
     {
       "id": "t93",
@@ -823,8 +823,8 @@
       "task": "Paid community for agents",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 10",
-      "note": "Agreed on the Dec 10 call: two levels. A do-it-yourself level with a short lesson every weekday and one live group call a month, held when members send questions ahead. A done-for-you level adds ready-made templates, materials in your brand and extra trainings. One-on-one calls with Maria are always paid."
+      "when": "Dec 17",
+      "note": "Agreed on the Dec 10 call: two levels. A do-it-yourself level with a short lesson every weekday and one live group call a month, and a done-for-you level with templates, materials in your brand and extra trainings. Dec 17: it can now be one community with both levels, so Florida Retirement Strategies agents get the same content in one place. Meghan will send you a login to look around, and we walk through it on the next call."
     },
     {
       "id": "t94",
@@ -868,8 +868,8 @@
       "task": "Clean up your contact fields and lists",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 10",
-      "note": "Unused fields and odd saved lists are being removed. Issue date and contract anniversary date are the same thing, so one field is renamed instead of adding a new one. Please do not create new fields yourselves."
+      "when": "Dec 17",
+      "note": "Unused fields and odd saved lists are being removed. Dec 17: Maria and Yilian will go through the contact fields themselves. Asset amount becomes Initial premium, and each client gets room for up to five policies, each with its own initial premium and issue date. Please do not create other new fields yourselves."
     },
     {
       "id": "t99",
@@ -877,8 +877,8 @@
       "task": "Issuing company list for each client's policy",
       "status": "Not started",
       "owner": "Meghan Donnelly",
-      "when": "After the company list",
-      "note": "Agreed on Dec 10: each client is linked to the company their policy is with, and each company keeps its contact info. Starts once we have your list of companies."
+      "when": "Dec 17",
+      "note": "Agreed on Dec 10, expanded on Dec 17: one list of your IMOs, the companies under each IMO, and for each one the contact info, website, logins and agent writing numbers. Each client is linked to the company their policy is with. Companies can be added by hand or from a spreadsheet. Starts once Yilian sends the list of details to track."
     },
     {
       "id": "t100",
@@ -887,7 +887,7 @@
       "status": "Waiting on you",
       "owner": "Maria",
       "when": "From the Dec 10 call",
-      "note": "We check first whether each one already exists but is hidden."
+      "note": "Dec 17: Maria and Yilian are now going through the contact fields themselves. Tell us if anything is still missing after that."
     },
     {
       "id": "t101",
@@ -968,7 +968,7 @@
       "status": "Not started",
       "owner": "Meghan Donnelly",
       "when": "Not scheduled yet",
-      "note": "Idea from Dec 10: group events a few times a year, like Maria's past Total Wine events."
+      "note": "Idea from Dec 10: group events a few times a year, like Maria's past Total Wine events. Dec 17: Maria would also like regular online FRS seminars with guest experts, once the main work is done."
     },
     {
       "id": "t110",
@@ -994,8 +994,8 @@
       "task": "Holiday office hours in the Dec 22 issue of The Weekly",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 16",
-      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us. Dec 16: Maria shared a holiday newsletter she likes, and that evening the holiday issue was sent to Maria to look over. She replied that she likes it. It goes out on Tuesday, Dec 22."
+      "when": "Dec 17",
+      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us. Dec 16: the holiday issue was sent to Maria to look over and she likes it. Dec 17: confirmed on the call, it goes out Tuesday, Dec 22 in place of the regular issue."
     },
     {
       "id": "t113",
@@ -1003,8 +1003,8 @@
       "task": "Add the new logo to Maria's email signatures",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 15",
-      "note": "Maria asked on Dec 14 for the new Maria Navas logo in all her signatures. Dec 15: Maria confirmed the image she wants, her desk photo in the black and white suit. Next: add it to her signatures with the new logo."
+      "when": "Dec 17",
+      "note": "Dec 17: Maria asked for the combined Maria Navas logo in place of her typed name, in both her GHL and Gmail signatures. The signature also gets the new phone number (786) 404-9960, her new email, the e-fax, the website and a booking link. Earlier: Maria picked her desk photo in the black and white suit."
     },
     {
       "id": "t114",
@@ -1021,8 +1021,8 @@
       "task": "Missed-call text uses your new name",
       "status": "Not started",
       "owner": "Meghan Donnelly",
-      "when": "Dec 15",
-      "note": "Maria asked on Dec 15: the automatic text sent after a missed call still says Florida Retirement Solutions. It will be changed to Florida Retirement Strategies."
+      "when": "Dec 17",
+      "note": "Maria asked on Dec 15: the automatic text after a missed call still says Florida Retirement Solutions. Agreed on Dec 17: it will say \"Hi, this is Maria with Florida Retirement Strategies. I saw that I missed your call.\" with a link to book a call."
     },
     {
       "id": "t116",
@@ -1032,6 +1032,96 @@
       "owner": "Meghan Donnelly",
       "when": "Dec 16",
       "note": "Maria asked on Dec 16: her LinkedIn profile still shows Florida Retirement Solutions and an older photo. Later that day she emailed the correct photo and company name to use. Both get updated to Florida Retirement Strategies and her current photo."
+    },
+    {
+      "id": "t117",
+      "area": "Newsletter and content",
+      "task": "Dec 29 issue of The Weekly",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 17",
+      "note": "Agreed on the Dec 17 call: The Weekly still goes out the Tuesday between Christmas and New Year's. Maria gets a test copy first."
+    },
+    {
+      "id": "t118",
+      "area": "Newsletter and content",
+      "task": "Email to everyone about your new name",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 17",
+      "note": "Agreed on Dec 17: Florida Retirement Solutions is now Florida Retirement Strategies, still the same Maria. It shares your new email and phone number, asks people to save you in their contacts, and invites anyone who unsubscribed by mistake to opt back in."
+    },
+    {
+      "id": "t119",
+      "area": "Booking and follow-up",
+      "task": "A 15-minute Chat with Maria calendar",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 17",
+      "note": "Agreed on Dec 17: for anyone who isn't booking an intro call or a plan review. Calendars you don't use get removed."
+    },
+    {
+      "id": "t120",
+      "area": "Moving your data",
+      "task": "Mark current clients as clients so they get your emails",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 17",
+      "note": "Found on the Dec 17 call: many clients came over from CRM Boost as leads, and some are set to do not disturb. Everyone with notes goes into one client list for Maria and Yilian to check. Then they are changed to clients, placed in your pipeline, and do not disturb is turned off so they get your emails."
+    },
+    {
+      "id": "t121",
+      "area": "Moving your data",
+      "task": "Merge the older contacts in the Maria Navas account",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 17",
+      "note": "Found on the Dec 17 call: about 1,244 older contacts sit in the Maria Navas account, some of them your clients. They get merged into your Florida Retirement Strategies contacts, and the Maria Navas account is kept for agents and coaching."
+    },
+    {
+      "id": "t122",
+      "area": "Maria Navas brand",
+      "task": "Real estate, mortgage and agent training corners in the Maria Navas newsletter",
+      "status": "Not started",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 17",
+      "note": "Maria's idea from Dec 17, with the theme \"You got your license. Now what?\" Anything about home loans carries Maria's NMLS number. We start with annuity agents first and add the rest later."
+    },
+    {
+      "id": "t123",
+      "area": "From you",
+      "task": "Go through your contact fields and remove what you don't need",
+      "status": "Waiting on you",
+      "owner": "Maria and Yilian",
+      "when": "From the Dec 17 call",
+      "note": "Shown on the call. Leave the newsletter, FRS tips and opportunity fields alone. Meghan can bring back anything removed by mistake."
+    },
+    {
+      "id": "t124",
+      "area": "From you",
+      "task": "Send the list of details to track for each IMO and company",
+      "status": "Waiting on you",
+      "owner": "Yilian",
+      "when": "From the Dec 17 call",
+      "note": "For example contact info, website, logins and agent writing numbers. A spreadsheet works too, if you have one."
+    },
+    {
+      "id": "t125",
+      "area": "From you",
+      "task": "Bring Maria's phone contacts into GHL",
+      "status": "Waiting on you",
+      "owner": "Yilian",
+      "when": "From the Dec 17 call",
+      "note": "Maria's iPhone contacts are more up to date. Export them from iCloud on the Mac, or with a cable if the sync won't work, and they get merged into your contacts. Meghan can help on a call."
+    },
+    {
+      "id": "t126",
+      "area": "From you",
+      "task": "Ask Tony about sending the home value updates under your name",
+      "status": "Waiting on you",
+      "owner": "Yilian",
+      "when": "From the Dec 17 call",
+      "note": "Maria forwarded one on Dec 17. Once we see how his system works, we plan the sending. Your client list stays in GHL and is never loaded into another company's system."
     }
   ],
   "dates": [
@@ -1048,16 +1138,22 @@
       "detail": "Lets readers know the office is closed Dec 24 to Jan 6"
     },
     {
-      "id": "d12",
-      "date": "2026-12-24",
-      "label": "Weekly call",
-      "detail": "10:30 AM ET (9:30 AM CT)"
-    },
-    {
       "id": "d14",
       "date": "2026-12-24",
       "label": "Office closed for the holidays",
       "detail": "Closed Dec 24 through Jan 6"
+    },
+    {
+      "id": "d15",
+      "date": "2026-12-29",
+      "label": "Weekly call",
+      "detail": "10:00 AM ET (9:00 AM CT), in place of the Dec 24 and Dec 31 calls"
+    },
+    {
+      "id": "d16",
+      "date": "2026-12-29",
+      "label": "Dec 29 issue of The Weekly",
+      "detail": "Maria gets a test copy first"
     },
     {
       "id": "d4",
@@ -1067,6 +1163,69 @@
     }
   ],
   "decisions": [
+    {
+      "id": "k32",
+      "date": "2026-12-17",
+      "area": "Maria Navas brand",
+      "decision": "One community with two paid levels, starting with annuity agents. Real estate and mortgage come later.",
+      "decided_by": "Maria",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
+    {
+      "id": "k31",
+      "date": "2026-12-17",
+      "area": "Booking",
+      "decision": "Plan review calls are 30 minutes at the top of the hour, with no same-day booking and up to 30 days out. A 15-minute Chat with Maria calendar covers everything else.",
+      "decided_by": "Maria",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
+    {
+      "id": "k30",
+      "date": "2026-12-17",
+      "area": "Calls and phone",
+      "decision": "The phone assistant, Bridget, is a backup. Maria's cell rings first, and Bridget only books appointments.",
+      "decided_by": "Maria and Meghan",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
+    {
+      "id": "k29",
+      "date": "2026-12-17",
+      "area": "Ads",
+      "decision": "Text and image ads start now while teachers are on break. Video ads are added later.",
+      "decided_by": "Maria",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
+    {
+      "id": "k28",
+      "date": "2026-12-17",
+      "area": "Newsletter",
+      "decision": "The Weekly goes out on Dec 22 (holiday issue) and Dec 29, with no holiday break.",
+      "decided_by": "Yilian",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
+    {
+      "id": "k27",
+      "date": "2026-12-17",
+      "area": "Calls",
+      "decision": "No weekly calls on Dec 24 or Dec 31. The next call is Tue, Dec 29 at 10 AM ET.",
+      "decided_by": "Maria, Yilian and Meghan",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
+    {
+      "id": "k26",
+      "date": "2026-12-17",
+      "area": "Follow-up",
+      "decision": "Birthday and issue date emails go out every day on each person's date, without Maria approving each one. Issue date emails invite a 30-minute plan review.",
+      "decided_by": "Maria",
+      "source": "Dec 17 call notes",
+      "source_url": "https://notes.wisprflow.ai/shared/Sk3nIGRaWAAU3XVQAVJounwmxwC1EFJWAiH9dD5xGQo"
+    },
     {
       "id": "k25",
       "date": "2026-12-03",
