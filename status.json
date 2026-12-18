@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Fri, Dec 18, 1:00 PM ET",
-    "headline": "Your website, booking follow-up and The Weekly are live, and your client list is ready for you to check so the birthday and review emails can start.",
-    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, and the new Facebook page. In progress: your clients from CRM Boost are tagged in one list to check, then the birthday and review emails turn on, plus the Dec 22 holiday issue, the phone assistant as a backup, Maria's signatures, the plan review booking for current clients, and the Maria Navas website and community. Still open: a Dec 29 issue, a note to everyone about your new name, the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: film a 2-minute video for your AI avatar, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: check the client list, go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
+    "updated_at": "Fri, Dec 18, 5:50 PM ET",
+    "headline": "Your website, booking follow-up, The Weekly and Maria's new email signature are live, and your list of 523 customers is ready for you to check so the birthday and review emails can start.",
+    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: your 523 customers are gathered in one list called Customers for you to check, then the birthday and review emails turn on, plus the Dec 22 holiday issue, the phone assistant as a backup, the plan review booking for current clients, and the Maria Navas website and community. Still open: a Dec 29 issue, a note to everyone about your new name, the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: look over the Customers list under Contacts (523 people) and tell Meghan if anyone isn't a client or is missing, film a 2-minute video for your AI avatar, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
     "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
   "tasks": [
@@ -1001,10 +1001,10 @@
       "id": "t113",
       "area": "Maria Navas brand",
       "task": "Add the new logo to Maria's email signatures",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 17",
-      "note": "Dec 17: Maria asked for the combined Maria Navas logo in place of her typed name, in both her GHL and Gmail signatures. The signature also gets the new phone number (786) 404-9960, her new email, the e-fax, the website and a booking link. Earlier: Maria picked her desk photo in the black and white suit."
+      "when": "Dec 18",
+      "note": "Dec 18: Maria's new signature is live in GHL and in her new Gmail, and shows on new emails and replies automatically. It has her logo, her photo, phone, email and website, plus a link to book a 15-minute chat."
     },
     {
       "id": "t114",
@@ -1066,8 +1066,8 @@
       "task": "Mark current clients as clients so they get your emails",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 17",
-      "note": "Dec 17: clients who came over from CRM Boost with notes are now tagged and gathered in one list for Maria and Yilian to check. After that check, they are changed to clients, placed in your pipeline, and do not disturb is turned off so they get your emails."
+      "when": "Dec 18",
+      "note": "Dec 18: everyone with a policy issue date now has a customer tag, 523 people, gathered in a saved list called Customers under Contacts. Meghan emailed Maria to look it over and say if anyone isn't a client or is missing. After that check, they are changed to clients, placed in your pipeline, and do not disturb is turned off so they get your emails."
     },
     {
       "id": "t121",
