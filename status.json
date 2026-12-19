@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Fri, Dec 18, 5:50 PM ET",
+    "updated_at": "Sat, Dec 19, 8:55 AM ET",
     "headline": "Your website, booking follow-up, The Weekly and Maria's new email signature are live, and your list of 523 customers is ready for you to check so the birthday and review emails can start.",
     "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: your 523 customers are gathered in one list called Customers for you to check, then the birthday and review emails turn on, plus the Dec 22 holiday issue, the phone assistant as a backup, the plan review booking for current clients, and the Maria Navas website and community. Still open: a Dec 29 issue, a note to everyone about your new name, the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: look over the Customers list under Contacts (523 people) and tell Meghan if anyone isn't a client or is missing, film a 2-minute video for your AI avatar, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
+    "needs_you": "Maria: look over the Customers list under Contacts (523 people) and tell Meghan if anyone isn't a client or is missing, film a 2-minute video for your AI avatar, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: set up Maria's new business email on her phone, send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
     "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
   "tasks": [
@@ -1004,7 +1004,7 @@
       "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Dec 18",
-      "note": "Dec 18: Maria's new signature is live in GHL and in her new Gmail, and shows on new emails and replies automatically. It has her logo, her photo, phone, email and website, plus a link to book a 15-minute chat."
+      "note": "Dec 18: Maria's new signature is live in GHL and in her new Gmail, and shows on new emails and replies automatically. It has her logo, her photo, phone, email and website, plus a link to book a 15-minute chat. Dec 18: the signature is on your new business email. Maria's personal Gmail is separate, so Maria should send from her new address, which Yilian is setting up on her phone."
     },
     {
       "id": "t114",
@@ -1067,7 +1067,7 @@
       "status": "In progress",
       "owner": "Meghan Donnelly",
       "when": "Dec 18",
-      "note": "Dec 18: everyone with a policy issue date now has a customer tag, 523 people, gathered in a saved list called Customers under Contacts. Meghan emailed Maria to look it over and say if anyone isn't a client or is missing. After that check, they are changed to clients, placed in your pipeline, and do not disturb is turned off so they get your emails."
+      "note": "Dec 18: everyone with a policy issue date now has a customer tag, 523 people, gathered in a saved list called Customers under Contacts. Meghan emailed Maria to look it over and say if anyone isn't a client or is missing. After that check, they are changed to clients, placed in your pipeline, and do not disturb is turned off so they get your emails. Maria replied the same day that she will look it over."
     },
     {
       "id": "t121",
@@ -1131,6 +1131,15 @@
       "owner": "Maria",
       "when": "Dec 17",
       "note": "Meghan emailed the details on Dec 17. Talk about anything on your phone, at eye level, facing good light in a quiet room. After you send it, you get a quick link to say one short sentence on camera to approve it."
+    },
+    {
+      "id": "t128",
+      "area": "From you",
+      "task": "Set up Maria's new business email on her phone",
+      "status": "Waiting on you",
+      "owner": "Yilian",
+      "when": "Dec 18",
+      "note": "So every email Maria sends goes out from maria@floridaretirementstrategies.com or her mariainavas.com address, with her updated info and new signature. Maria asked on Dec 18 that all her emails show her corrected info."
     }
   ],
   "dates": [
