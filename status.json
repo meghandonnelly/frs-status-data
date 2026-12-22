@@ -1,8 +1,8 @@
 {
   "summary": {
-    "updated_at": "Tue, Dec 22, 8:55 AM ET",
-    "headline": "Your website, booking follow-up, The Weekly and Maria's new email signature are live, today's holiday issue of The Weekly is lined up to go out, and your list of 521 customers is ready for you to check so the birthday and review emails can start.",
-    "body": "Done: the website in English and Spanish, The Weekly, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: your 521 customers are gathered in one list called Customers for you to check, then the birthday and review emails turn on, plus today's holiday issue, which is lined up to go out, the new Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, and the Maria Navas website and community. Still open: a Dec 29 issue, a note to everyone about your new name, the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "updated_at": "Tue, Dec 22, 1:05 PM ET",
+    "headline": "Your website, booking follow-up, The Weekly and Maria's new email signature are live, today's holiday issue of The Weekly went out this morning, and your list of 521 customers is ready for you to check so the birthday and review emails can start.",
+    "body": "Done: the website in English and Spanish, The Weekly including today's holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: your 521 customers are gathered in one list called Customers for you to check, then the birthday and review emails turn on, plus making sure emails Maria sends through the AI assistant carry her signature, the new Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, and the Maria Navas website and community. Still open: a Dec 29 issue, a note to everyone about your new name, the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: look over the Customers list under Contacts (521 people) and tell Meghan if anyone isn't a client or is missing, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: set up Maria's new business email on her phone, send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
     "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
@@ -130,8 +130,8 @@
       "task": "Newsletter assistant built inside your GHL",
       "status": "Done",
       "owner": "Meghan Donnelly",
-      "when": "Dec 15",
-      "note": "The Weekly went out Nov 24, Dec 1, Dec 8 and Dec 15. Maria approved the Dec 15 issue on Dec 14 and it went out the afternoon of Dec 15. Each issue is written in Maria's voice and saved as a draft for approval. Nothing goes to subscribers on its own."
+      "when": "Dec 22",
+      "note": "The Weekly went out Nov 24, Dec 1, Dec 8, Dec 15 and Dec 22. Each issue is written in Maria's voice and saved as a draft for approval. Nothing goes to subscribers on its own."
     },
     {
       "id": "t15",
@@ -992,10 +992,10 @@
       "id": "t112",
       "area": "Newsletter and content",
       "task": "Holiday office hours in the Dec 22 issue of The Weekly",
-      "status": "In progress",
+      "status": "Done",
       "owner": "Meghan Donnelly",
       "when": "Dec 22",
-      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us. Dec 16: the holiday issue was sent to Maria to look over and she likes it. Dec 17: confirmed on the call, it goes out in place of the regular issue. Checked Dec 22: it is lined up to go out today to 664 readers."
+      "note": "Maria asked on Dec 14: let readers know the office is closed Dec 24 through Jan 6 for the holidays, and invite them to share their birthday with us. Maria looked it over on Dec 16 and liked it. It went out the morning of Dec 22, and Maria said it looks nice."
     },
     {
       "id": "t113",
@@ -1140,13 +1140,22 @@
       "owner": "Yilian",
       "when": "Dec 18",
       "note": "So every email Maria sends goes out from maria@floridaretirementstrategies.com or her mariainavas.com address, with her updated info and new signature. Maria asked on Dec 18 that all her emails show her corrected info."
+    },
+    {
+      "id": "t129",
+      "area": "Booking and follow-up",
+      "task": "Maria's signature on emails written by the AI assistant",
+      "status": "In progress",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 22",
+      "note": "Dec 22: Maria is now writing and sending emails by talking to the AI assistant in GHL. Yilian noticed those emails go out without Maria's signature. Meghan is setting up the assistant to always add Maria's signature. For texts sent to many people at once, only a short sign-off with Maria's name fits, so the full details are better sent after a missed call or a chat."
     }
   ],
   "dates": [
     {
       "id": "d13",
       "date": "2026-12-22",
-      "label": "Holiday issue of The Weekly",
+      "label": "Holiday issue of The Weekly went out",
       "detail": "Lets readers know the office is closed Dec 24 to Jan 6"
     },
     {
