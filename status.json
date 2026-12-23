@@ -1,8 +1,8 @@
 {
   "summary": {
-    "updated_at": "Wed, Dec 23, 12:55 PM ET",
+    "updated_at": "Wed, Dec 23, 5:55 PM ET",
     "headline": "Your website, booking follow-up, The Weekly and Maria's new email signature are live, the Dec 29 issue and the email about your new name are written, and your list of 521 customers is ready for you to check so the birthday and review emails can start.",
-    "body": "Done: the website in English and Spanish, The Weekly including the Dec 22 holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: the Dec 29 issue of The Weekly and the email about your new name are written and being checked, your 521 customers are gathered in one list called Customers for you to check before the birthday and review emails turn on, plus Maria's signature on emails from the AI assistant, the Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, and the Maria Navas website and community. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "body": "Done: the website in English and Spanish, The Weekly including the Dec 22 holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: the Dec 29 issue of The Weekly and the email about your new name are written and being checked, your 521 customers are gathered in one list called Customers for you to check before the birthday and review emails turn on, plus Maria's signature on emails from the AI assistant, the Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, seeing and answering Maria's emails inside GHL, and the Maria Navas website and community. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: approve your AI avatar with the link Meghan emailed (it works until about 11 AM on Dec 24), look over the Customers list under Contacts (521 people) and tell Meghan if anyone isn't a client or is missing, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: read the test of the new-name email and say if you want changes, go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: set up Maria's new business email on her phone, send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
     "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
@@ -805,8 +805,8 @@
       "task": "Report on the small GHL account charges",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 8",
-      "note": "Maria asked about small charges on Dec 2. We are putting together a report and will show you where to find them in your account settings."
+      "when": "Dec 23",
+      "note": "Maria asked about small charges on Dec 2, and again on Dec 23 about the automatic top-ups to your GHL wallet. We are putting together a report and will show you where to find them in your account settings."
     },
     {
       "id": "t92",
@@ -1167,6 +1167,15 @@
       "owner": "Maria and Yilian",
       "when": "Dec 23",
       "note": "Meghan sent you both a test of \"Same Maria, new name and a new email\" on Dec 23. Your first name may not show after \"Hi\" in the test, so don't worry about that part."
+    },
+    {
+      "id": "t132",
+      "area": "Booking and follow-up",
+      "task": "See and answer Maria's emails inside GHL",
+      "status": "In progress",
+      "owner": "Meghan Donnelly",
+      "when": "Dec 23",
+      "note": "Maria asked on Dec 23 to see the emails she receives in GHL Conversations and reply from there. Meghan replied the same day. Emails Maria sends from GHL already go out from maria@floridaretirementstrategies.com."
     }
   ],
   "dates": [
@@ -1186,7 +1195,7 @@
       "id": "d15",
       "date": "2026-12-29",
       "label": "Weekly call",
-      "detail": "10:00 AM ET (9:00 AM CT), in place of the Dec 24 and Dec 31 calls"
+      "detail": "10:00 AM ET (9:00 AM CT). No call on Dec 24."
     },
     {
       "id": "d16",
