@@ -1,9 +1,9 @@
 {
   "summary": {
-    "updated_at": "Thu, Dec 24, 12:55 PM ET",
-    "headline": "Your website, booking follow-up, The Weekly and Maria's new email signature are live, and the Dec 29 issue is being turned into a new-year planning issue.",
-    "body": "Done: the website in English and Spanish, The Weekly including the Dec 22 holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page and Maria's new email signature. In progress: the Dec 29 issue of The Weekly (now focused on planning for 2027) and the email about your new name, your 521 customers gathered in one list for you to check before the birthday and review emails turn on, plus Maria's signature on emails from the AI assistant, the Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, seeing and answering Maria's emails inside GHL, and the Maria Navas website and community. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
-    "needs_you": "Maria: if you did not get to the avatar camera check before the link stopped working at about 11 AM ET today, let Meghan know, look over the Customers list under Contacts (521 people) and tell Meghan if anyone isn't a client or is missing, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: read the test of the new-name email and say if you want changes, go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: set up Maria's new business email on her phone, send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
+    "updated_at": "Thu, Dec 24, 5:55 PM ET",
+    "headline": "Maria approved her AI avatar and the new-name email today, and your website, booking follow-up, The Weekly and Maria's new email signature are all live.",
+    "body": "Done: the website in English and Spanish, The Weekly including the Dec 22 holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, Maria's new email signature, and today Maria's AI avatar approval and her OK on the new-name email. In progress: sending the new-name email to everyone, the Dec 29 issue of The Weekly (now focused on planning for 2027), your 521 customers gathered in one list for you to check before the birthday and review emails turn on, plus Maria's signature on emails from the AI assistant, the Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, seeing and answering Maria's emails inside GHL, and the Maria Navas website and community. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "needs_you": "Maria: look over the Customers list under Contacts (521 people) and tell Meghan if anyone isn't a client or is missing, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: set up Maria's new business email on her phone, send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
     "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
   },
   "tasks": [
@@ -1048,8 +1048,8 @@
       "task": "Email to everyone about your new name",
       "status": "In progress",
       "owner": "Meghan Donnelly",
-      "when": "Dec 23",
-      "note": "Agreed on Dec 17: Florida Retirement Solutions is now Florida Retirement Strategies, still the same Maria. It shares your new email, phone number and website, asks people to save you in their contacts, and invites anyone who unsubscribed by mistake to opt back in. Dec 23: Maria and Yilian each got a test copy called \"Same Maria, new name and a new email\". It goes to everyone once you are happy with it."
+      "when": "Dec 24",
+      "note": "Agreed on Dec 17: Florida Retirement Solutions is now Florida Retirement Strategies, still the same Maria. It shares your new email, phone number and website, asks people to save you in their contacts, and invites anyone who unsubscribed by mistake to opt back in. Dec 23: Maria and Yilian each got a test copy called \"Same Maria, new name and a new email\". Dec 24: Maria said the test is perfect, so it is ready to go to everyone."
     },
     {
       "id": "t119",
@@ -1129,8 +1129,8 @@
       "task": "Film a 2-minute video of yourself for your AI avatar",
       "status": "Done",
       "owner": "Maria",
-      "when": "Dec 23",
-      "note": "Maria sent her video on Dec 21, thank you. Dec 23: Meghan emailed Maria a link to approve her avatar by saying one short sentence on camera. The first try did not go through, so one more try is needed."
+      "when": "Dec 24",
+      "note": "Maria sent her video on Dec 21, thank you. Dec 24: Maria approved her avatar on camera, so it can now be finished."
     },
     {
       "id": "t128",
@@ -1154,19 +1154,19 @@
       "id": "t130",
       "area": "From you",
       "task": "Approve your AI avatar with one short sentence on camera",
-      "status": "Waiting on you",
+      "status": "Done",
       "owner": "Maria",
       "when": "Dec 24",
-      "note": "Meghan emailed the link on Dec 23. Maria tried that evening, but the check did not go through because the code could not be matched. The link stopped working at about 11 AM ET on Dec 24. If the check still did not go through, let Meghan know."
+      "note": "Maria did the camera check again on Dec 24 and it showed approved. Thank you, Maria!"
     },
     {
       "id": "t131",
       "area": "From you",
       "task": "Read the new-name test email and send any changes",
-      "status": "Waiting on you",
+      "status": "Done",
       "owner": "Maria and Yilian",
-      "when": "Dec 23",
-      "note": "Meghan sent you both a test of \"Same Maria, new name and a new email\" on Dec 23. Your first name may not show after \"Hi\" in the test, so don't worry about that part."
+      "when": "Dec 24",
+      "note": "Meghan sent you both a test of \"Same Maria, new name and a new email\" on Dec 23. Maria read it on Dec 24 and said it is perfect."
     },
     {
       "id": "t132",
@@ -1184,12 +1184,6 @@
       "date": "2026-12-24",
       "label": "Office closed for the holidays",
       "detail": "Closed Dec 24 through Jan 6"
-    },
-    {
-      "id": "d17",
-      "date": "2026-12-24",
-      "label": "Avatar approval link stopped working",
-      "detail": "About 11 AM ET. If the check did not go through, let Meghan know."
     },
     {
       "id": "d15",
