@@ -1,10 +1,10 @@
 {
   "summary": {
-    "updated_at": "Thu, Dec 24, 5:55 PM ET",
-    "headline": "Maria approved her AI avatar and the new-name email today, and your website, booking follow-up, The Weekly and Maria's new email signature are all live.",
-    "body": "Done: the website in English and Spanish, The Weekly including the Dec 22 holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, Maria's new email signature, and today Maria's AI avatar approval and her OK on the new-name email. In progress: sending the new-name email to everyone, the Dec 29 issue of The Weekly (now focused on planning for 2027), your 521 customers gathered in one list for you to check before the birthday and review emails turn on, plus Maria's signature on emails from the AI assistant, the Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, seeing and answering Maria's emails inside GHL, and the Maria Navas website and community. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
+    "updated_at": "Fri, Dec 25, 8:55 AM ET",
+    "headline": "Maria approved her AI avatar and the new-name email on Dec 24, and your website, booking follow-up, The Weekly and Maria's new email signature are all live.",
+    "body": "Done: the website in English and Spanish, The Weekly including the Dec 22 holiday issue, booking reminders and follow-up, Google Workspace, mariainavas.com, the new Facebook page, Maria's new email signature, and on Dec 24 Maria's AI avatar approval and her OK on the new-name email. In progress: sending the new-name email to everyone, the Dec 29 issue of The Weekly (now focused on planning for 2027), your 521 customers gathered in one list for you to check before the birthday and review emails turn on, plus Maria's signature on emails from the AI assistant, the Chat with Maria calendar, the phone assistant as a backup, the plan review booking for current clients, seeing and answering Maria's emails inside GHL, and the Maria Navas website and community. Still open: the first text and image ads, your IMO and company list, the Spanish Weekly and cancelling roomvu before Jan 27.",
     "needs_you": "Maria: look over the Customers list under Contacts (521 people) and tell Meghan if anyone isn't a client or is missing, send the English recording again (the file was missing), the list of insurance companies you work with, and pick a holiday calendar for your booking page. Maria and Yilian: go through your contact fields and remove what you don't need, and pick the video for the free agent training. Yilian: set up Maria's new business email on her phone, send the list of details to track for each IMO, bring Maria's phone contacts into GHL, ask Tony about the home value updates, send the original FRS video file, your client reviews and the agents list, add the Summit and Creative One logins to the vault, and help Meghan into Dropbox.",
-    "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT). No call on Dec 24."
+    "next_call": "Tue, Dec 29, 10:00 AM ET (9:00 AM CT)."
   },
   "tasks": [
     {
@@ -1180,22 +1180,22 @@
   ],
   "dates": [
     {
-      "id": "d14",
-      "date": "2026-12-24",
-      "label": "Office closed for the holidays",
-      "detail": "Closed Dec 24 through Jan 6"
-    },
-    {
       "id": "d15",
       "date": "2026-12-29",
       "label": "Weekly call",
-      "detail": "10:00 AM ET (9:00 AM CT). No call on Dec 24."
+      "detail": "10:00 AM ET (9:00 AM CT)"
     },
     {
       "id": "d16",
       "date": "2026-12-29",
       "label": "Dec 29 issue of The Weekly",
       "detail": "Maria gets a test copy first"
+    },
+    {
+      "id": "d14",
+      "date": "2027-01-06",
+      "label": "Last day of the holiday office closure",
+      "detail": "The office is closed Dec 24 through Jan 6"
     },
     {
       "id": "d4",
